@@ -1,0 +1,8 @@
+.content {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  column-gap: 16px;
+  flex-direction: column;
+  padding: 16px;
+}

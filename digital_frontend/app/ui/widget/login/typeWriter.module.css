@@ -1,0 +1,25 @@
+@media (max-width: 600px) {
+  .cursor {
+    display: none !important;
+  }
+
+  .welcome {
+    display: none;
+  }
+}
+
+@media (max-width: 1400px) {
+  .welcome {
+    font-size: 64px;
+    left: 0;
+  }
+}
+
+.welcome {
+  position: absolute;
+  top: 1em;
+  left: 0;
+  width: 100%;
+  max-width: 480px;
+  font-size: 96px;
+}

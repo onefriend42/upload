@@ -1,0 +1,210 @@
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.venv
+venv/
+ENV/
+env/
+.conda/
+
+# ============================================
+# Node.js / Next.js
+# ============================================
+node_modules/
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+.npm
+.eslintcache
+.stylelintcache
+.yarn-integrity
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# ============================================
+# 环境变量和配置文件
+# ============================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.local
+.envrc
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ============================================
+# 缓存和临时文件
+# ============================================
+*.cache
+.cache/
+pip_cache/
+huggingface_cache/
+.cache/
+*.tmp
+*.temp
+.tmp/
+.temp/
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+root/
+miniconda3/
+Hal/
+models/
+# ============================================
+# 大文件和模型
+# ============================================
+models/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.pb
+*.h5
+*.weights
+*.fbx
+*.obj
+*.glb
+*.gltf
+*.vrm
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.bz2
+
+# ============================================
+# 数据库文件
+# ============================================
+*.db
+*.sqlite
+*.sqlite3
+dump.rdb
+*.rdb
+
+# ============================================
+# Conda 和虚拟环境
+# ============================================
+miniconda3/
+anaconda3/
+conda-meta/
+.conda/
+
+# ============================================
+# IDE 和编辑器
+# ============================================
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+.project
+.classpath
+.settings/
+*.iml
+*.ipr
+*.iws
+
+# ============================================
+# 操作系统文件
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ============================================
+# Jupyter Notebook
+# ============================================
+.ipynb_checkpoints
+*.ipynb
+
+# ============================================
+# 其他
+# ============================================
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.swo
+*.swp
+*~
+.project
+.classpath
+.settings/
+*.sublime-*
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ============================================
+# 项目特定
+# ============================================
+# 如果某些大文件目录需要保留部分文件，可以单独处理
+# 例如：!models/README.md
+

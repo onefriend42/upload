@@ -1,0 +1,40 @@
+.container {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: 1fr;
+  background-color: var(--md-sys-color-surface, "#fff");
+  overflow-y: hidden;
+}
+
+.sidebar-container {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.content-container {
+  grid-column: 2;
+  grid-row: 1;
+  overflow-y: scroll;
+}
+
+/*内容 单独写*/
+.content-container {
+  background-color: var(--md-sys-color-surface-variant, "#fff");
+  border-radius: 24px;
+  margin: 24px 24px 0 24px;
+  display: flex;
+  flex-direction: column;
+  column-gap: 8px;
+  height: 95%;
+}
+
+.content {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  column-gap: 8px;
+  row-gap: 8px;
+  flex-wrap: wrap;
+}

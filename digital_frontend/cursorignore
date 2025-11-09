@@ -1,0 +1,64 @@
+# 依赖目录
+/node_modules
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# 测试文件
+/coverage
+
+# Next.js 编译文件
+/.next/
+/out/
+
+# 产品构建文件
+/build
+/dist
+
+# 系统文件
+.DS_Store
+*.pem
+Thumbs.db
+
+# 日志文件
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# 环境变量文件
+.env
+.env*.local
+
+# Vercel 部署文件
+.vercel
+
+# TypeScript 编译信息
+*.tsbuildinfo
+next-env.d.ts
+
+# 3D模型文件
+*.vrm
+
+# 记录文件
+apis.md
+
+# 缓存目录
+.cache
+.npm
+.eslintcache
+
+# IDE和编辑器配置
+/.idea
+/.vscode
+*.swp
+*.swo
+
+# 临时文件
+/tmp
+/temp
+
+# 数据库文件
+*.sqlite
+*.sqlite3
+*.db 

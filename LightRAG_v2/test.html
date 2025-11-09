@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>生成知识图谱</title>
+</head>
+<body>
+    <h1>生成知识图谱</h1>
+    <button id="generateGraph">生成图谱</button>
+    <iframe id="graphFrame" style="width: 100%; height: 100vh; display: none;"></iframe>
+
+    <script>
+        document.getElementById('generateGraph').addEventListener('click', async () => {
+            const response = await fetch('http://127.0.0.1:11111/generate-graph');
+            if (response.ok) {
+                const htmlContent = await response.text();
+                const frame = document.getElementById('graphFrame');
+                frame.srcdoc = htmlContent;  // 将返回的 HTML 内容插入到 iframe
+                frame.style.display = 'block'; // 显示 iframe
+            } else {
+                const errorData = await response.json();
+                alert("生成图谱失败: " + errorData.error);
+            }
+        });
+    </script>
+</body>
+</html>

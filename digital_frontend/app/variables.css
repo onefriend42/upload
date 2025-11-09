@@ -1,0 +1,49 @@
+body.dark-mode {
+  --container-highlight-background-color: var(
+    --md-sys-color-on-primary-container
+  );
+  --container-highlight-background-color-variant: hsl(
+    from var(--md-sys-color-on-primary-container) h 60 80
+  );
+  --container-highlight-box-shadow: inset 0 0 8px 2px
+      hsl(from var(--md-sys-color-on-secondary-container) h s 60),
+    0 0 8px 2px #000;
+
+  --text-color: #fff;
+  --text-color-reverse: #000;
+  --border-color: #fff;
+  --border-color-reverse: #000;
+  --shadow-color: #eeeeee;
+  --default-container-color: #000;
+  --overlay-color: #00000080;
+
+  --highlight-button-background-color: var(--md-sys-color-primary-container);
+  --highlight-button-text-color: var(--text-color);
+
+  --text-on-light-colored-container: var(--md-sys-color-on-primary, #000);
+}
+
+body {
+  --container-highlight-background-color: var(--md-sys-color-primary-container);
+  --container-highlight-box-shadow: inset 0 0 8px 2px
+      hsl(from var(--md-sys-color-primary-container) h s 60),
+    0 0 8px 2px #fff;
+  --container-highlight-background-color-variant: hsl(
+    from var(--md-sys-color-on-primary-container) h 60 80
+  );
+
+  --text-color: #000;
+  --text-color-reverse: #fff;
+  --default-container-color: #fff;
+  --overlay-color: #ffffff80;
+  --text-on-light-colored-container: #000;
+  --border-color: #fff;
+  --border-color-reverse: #000;
+  --shadow-color: #676767;
+
+  --highlight-button-background-color: var(--md-sys-color-primary);
+  --highlight-button-text-color: var(--text-color-reverse);
+
+  /*深色浅色通用*/
+  --page-background: var(--md-sys-color-surface);
+}

@@ -1,0 +1,144 @@
+{
+  "voices": {
+    "ec3582fa-c6db-4fa7-b88f-c4f52d7e5c0f": {
+      "voice_name": "ooo",
+      "audio_path": "/root/sj-tmp/digital-human-backend/uploads/references/ec3582fa-c6db-4fa7-b88f-c4f52d7e5c0f.wav",
+      "reference_text": "你说得对，但是原神是由米哈游自主研发的一款全新开放世界冒险游戏。",
+      "language": "zh",
+      "user_id": "7dbe2226-df74-4a44-941f-7c887980d3c7",
+      "created_at": "2025-10-22T16:52:11.721120",
+      "duration": 6.38,
+      "sample_rate": 32000
+    },
+    "b91551c8-e42f-4416-b893-472eb07d5965": {
+      "voice_name": "voice_test",
+      "audio_path": "/root/sj-tmp/digital-human-backend/uploads/references/b91551c8-e42f-4416-b893-472eb07d5965.wav",
+      "reference_text": "你说得对，但是原神是由米哈游开发的一款全新开放世界冒险游戏。",
+      "language": "zh",
+      "user_id": "e2557647-8dbd-497b-9c52-cbe2bf2894dc",
+      "created_at": "2025-11-06T12:12:30.617355",
+      "duration": 6.38,
+      "sample_rate": 32000
+    },
+    "970135c4-1c74-4eb8-a6b2-8a869fdd7dc9": {
+      "voice_name": "zjh_voice_test",
+      "audio_path": "/root/sj-tmp/digital-human-backend/uploads/references/970135c4-1c74-4eb8-a6b2-8a869fdd7dc9.wav",
+      "reference_text": "梁启超先生曾经告诉我们，少年当自强。而当今时代的学生应该做到俭以修身，明以养德。",
+      "language": "zh",
+      "user_id": "74d160e9-fcc8-4f0b-ac6a-4618ddefbfeb",
+      "created_at": "2025-11-06T12:36:11.432148",
+      "duration": 10.3,
+      "sample_rate": 48000
+    },
+    "2dc42fe2-3b16-48b6-b223-038aabc86cd1": {
+      "voice_name": "全能知识手",
+      "audio_path": "/root/sj-tmp/digital-human-backend/uploads/references/2dc42fe2-3b16-48b6-b223-038aabc86cd1.wav",
+      "reference_text": "你说的对，但是原神是由米哈游开发的一款全新开放世界冒险游戏。",
+      "language": "zh",
+      "user_id": "c88c10ff-69bf-4e25-b320-b642d593542f",
+      "created_at": "2025-11-08T00:38:06.561439",
+      "duration": 6.38,
+      "sample_rate": 32000
+    },
+    "a2484a4d-837d-4a1b-866a-42bc4c58601f": {
+      "voice_name": "知识全能手",
+      "audio_path": "/root/sj-tmp/digital-human-backend/uploads/references/a2484a4d-837d-4a1b-866a-42bc4c58601f.wav",
+      "reference_text": "你说的对，但是原神是由米哈游开发的一款全新开放世界冒险游戏。",
+      "language": "zh",
+      "user_id": "b5fff06a-5d69-478b-9b0d-57071ff52a32",
+      "created_at": "2025-11-08T01:14:41.467922",
+      "duration": 6.38,
+      "sample_rate": 32000
+    },
+    "84fbfc65-60fd-4556-896f-94d17c2d07c0": {
+      "voice_name": "uv",
+      "audio_path": "/root/sj-tmp/digital-human-backend/uploads/references/84fbfc65-60fd-4556-896f-94d17c2d07c0.wav",
+      "reference_text": "你说的对，但是原神是由米哈游开发的一款全新开放世界冒险游戏。",
+      "language": "zh",
+      "user_id": "69f02157-5b8a-477e-b15a-031b587aeaf7",
+      "created_at": "2025-11-09T08:07:20.164644",
+      "duration": 6.38,
+      "sample_rate": 32000
+    },
+    "39b848f3-faf4-4d3d-bd35-03d3e8abfe25": {
+      "voice_name": "uv",
+      "audio_path": "/root/sj-tmp/digital-human-backend/uploads/references/39b848f3-faf4-4d3d-bd35-03d3e8abfe25.wav",
+      "reference_text": "你说得对，但是原神是由米哈游开发的一款全新开放世界冒险游戏。",
+      "language": "zh",
+      "user_id": "a7332d00-be8c-403f-9405-7182719f01a7",
+      "created_at": "2025-11-09T08:22:17.328717",
+      "duration": 6.38,
+      "sample_rate": 32000
+    },
+    "90477004-0d99-4f49-b87c-99886bc27bfb": {
+      "voice_name": "uv",
+      "audio_path": "/root/sj-tmp/digital-human-backend/uploads/references/90477004-0d99-4f49-b87c-99886bc27bfb.wav",
+      "reference_text": "你说得对，但是原神是由米哈游开发的一款全新开放世界冒险游戏。",
+      "language": "zh",
+      "user_id": "62fa13d8-1e37-4208-8136-b8d7efd961e6",
+      "created_at": "2025-11-09T08:38:37.933559",
+      "duration": 6.38,
+      "sample_rate": 32000
+    },
+    "ff5b5617-7568-4cca-b513-bde0c3647fa3": {
+      "voice_name": "知识全能手",
+      "audio_path": "/root/sj-tmp/digital-human-backend/uploads/references/ff5b5617-7568-4cca-b513-bde0c3647fa3.wav",
+      "reference_text": "你说得对，但是原神是由米哈游开发的一款全新开放世界冒险游戏。",
+      "language": "zh",
+      "user_id": "3a735d0e-2dd4-4937-9474-e8bd5f978cbc",
+      "created_at": "2025-11-09T11:47:56.561973",
+      "duration": 6.38,
+      "sample_rate": 32000
+    },
+    "b1c0dc42-e4b6-4194-8d64-392209c153a3": {
+      "voice_name": "全能知识手",
+      "audio_path": "/root/sj-tmp/digital-human-backend/uploads/references/b1c0dc42-e4b6-4194-8d64-392209c153a3.wav",
+      "reference_text": "你说得对，但是原神是由米哈游开发的一款全新开放世界冒险游戏。",
+      "language": "zh",
+      "user_id": "291a5cf3-6e12-4822-86e4-388f16e861f3",
+      "created_at": "2025-11-09T11:57:11.292579",
+      "duration": 6.38,
+      "sample_rate": 32000
+    },
+    "990a373f-c549-40d9-a88f-635c2fa4e074": {
+      "voice_name": "全能知识手",
+      "audio_path": "/root/sj-tmp/digital-human-backend/uploads/references/990a373f-c549-40d9-a88f-635c2fa4e074.wav",
+      "reference_text": "你说得对，但是原神是由米哈游开发的一款全新开放世界冒险游戏。",
+      "language": "zh",
+      "user_id": "1a20da7e-9b99-4074-8911-e1dd74d8a3be",
+      "created_at": "2025-11-09T12:37:33.183681",
+      "duration": 6.38,
+      "sample_rate": 32000
+    },
+    "f5147288-8cd4-4bd1-8d06-3d6541ec14ab": {
+      "voice_name": "自定义贴图角色",
+      "audio_path": "/root/sj-tmp/digital-human-backend/uploads/references/f5147288-8cd4-4bd1-8d06-3d6541ec14ab.wav",
+      "reference_text": "你说得对，但是原神是由米哈游开发的一款全新开放世界冒险游戏。",
+      "language": "zh",
+      "user_id": "e22964ca-8b6d-47f1-a058-a7feacb5b0ed",
+      "created_at": "2025-11-09T12:49:15.357768",
+      "duration": 6.38,
+      "sample_rate": 32000
+    },
+    "42a55e4d-601f-4009-877e-ac44d7071869": {
+      "voice_name": "123",
+      "audio_path": "/root/sj-tmp/digital-human-backend/uploads/references/42a55e4d-601f-4009-877e-ac44d7071869.wav",
+      "reference_text": "123",
+      "language": "zh",
+      "user_id": "2ef7cbc9-3f43-4d83-a1fd-a6fa5630c803",
+      "created_at": "2025-11-09T13:13:49.055563",
+      "duration": 6.38,
+      "sample_rate": 32000
+    },
+    "f50c3172-b03e-4bb9-a049-61376b330a59": {
+      "voice_name": "自定义贴图角色",
+      "audio_path": "/root/sj-tmp/digital-human-backend/uploads/references/f50c3172-b03e-4bb9-a049-61376b330a59.wav",
+      "reference_text": "你说的对，但是原神是由米哈游开发的一款全新开放世界冒险游戏。",
+      "language": "zh",
+      "user_id": "303b33e7-50ea-48a6-b8c1-401ef8261f3e",
+      "created_at": "2025-11-09T14:12:21.429555",
+      "duration": 6.38,
+      "sample_rate": 32000
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mode": "demo",
+  "timestamp": "2025-11-09T06:20:04.320592",
+  "input_image": "img/MEN-Jackets_Vests-id_00003336-09_1_front.jpg",
+  "workspace": "output/test_20251109_061950",
+  "note": "这是演示模式，完整功能需要安装所有依赖"
+}

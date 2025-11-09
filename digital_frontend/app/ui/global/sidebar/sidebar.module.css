@@ -1,0 +1,93 @@
+.container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px;
+}
+
+.navigations {
+  width: 100%;
+  height: 100%;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.controller-container {
+  width: 100%;
+  display: flex;
+  flex-direction: row-reverse;
+  margin-top: 16px;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 32px;
+}
+
+.user-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 8px;
+  padding: 8px 0px;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  row-gap: 4px;
+  flex: 3 0 0;
+}
+
+.notifications {
+  flex: 1 0 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+.main-navigation-items-container {
+  margin-top: 24px;
+}
+
+.bottom {
+  margin-top: auto;
+}
+
+.theming {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 16px;
+}
+
+.announcement {
+  margin-top: 16px;
+  --md-filled-card-container-color: var(--md-sys-color-on-primary-container);
+}
+
+.announcement-md {
+  margin-top: 32px;
+}
+
+.announcement-content {
+  padding: 32px 16px;
+  font-size: 20px;
+  color: var(--md-sys-color-on-primary);
+  display: flex;
+  flex-direction: column;
+}
+
+.announcement-image {
+  width: 100%;
+  height: auto;
+}
+
+.bottom-navigation-items-container {
+  padding-top: 1rem;
+}

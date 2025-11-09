@@ -1,0 +1,1 @@
+# Sample DensePose PKL file

@@ -1,0 +1,11 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: center;
+  row-gap: 4px;
+}
+
+.label {
+  font-size: 12px;
+}

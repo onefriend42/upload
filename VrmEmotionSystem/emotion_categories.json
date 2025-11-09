@@ -1,0 +1,571 @@
+{
+  "metadata": {
+    "version": "2.0",
+    "description": "VRM情感分类系统的情感类别体系定义 - 扩展至16个情感类别",
+    "total_categories": 16,
+    "total_intensity_levels": 4,
+    "total_combinations": 64
+  },
+  "emotion_categories": [
+    {
+      "category_id": "happy",
+      "category_name": "开心类",
+      "description": "表达喜悦、快乐、满足等正面情感",
+      "intensity_levels": [
+        {
+          "level_id": "happy_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的愉悦感，如微笑、满意",
+          "representative_words": ["微笑", "满意", "不错", "还可以"]
+        },
+        {
+          "level_id": "happy_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的快乐感，如开心、高兴",
+          "representative_words": ["开心", "高兴", "愉快", "快乐"]
+        },
+        {
+          "level_id": "happy_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的兴奋感，如兴奋、激动",
+          "representative_words": ["兴奋", "激动", "太好了", "非常开心"]
+        },
+        {
+          "level_id": "happy_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的狂喜感，如狂喜、乐翻天",
+          "representative_words": ["狂喜", "乐翻天", "疯狂开心", "爽到爆"]
+        }
+      ]
+    },
+    {
+      "category_id": "sad",
+      "category_name": "悲伤类",
+      "description": "表达难过、悲伤、失落等负面情感",
+      "intensity_levels": [
+        {
+          "level_id": "sad_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的失落感，如失落、不开心",
+          "representative_words": ["失落", "不开心", "有点难过", "不太好"]
+        },
+        {
+          "level_id": "sad_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的悲伤感，如难过、悲伤",
+          "representative_words": ["难过", "悲伤", "伤心", "沮丧"]
+        },
+        {
+          "level_id": "sad_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的痛苦感，如痛苦、很难过",
+          "representative_words": ["痛苦", "很难过", "心碎", "非常伤心"]
+        },
+        {
+          "level_id": "sad_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的绝望感，如绝望、崩溃",
+          "representative_words": ["绝望", "崩溃", "生不如死", "万念俱灰"]
+        }
+      ]
+    },
+    {
+      "category_id": "angry",
+      "category_name": "愤怒类",
+      "description": "表达不满、生气、愤怒等情感",
+      "intensity_levels": [
+        {
+          "level_id": "angry_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的不满感，如不满、有点生气",
+          "representative_words": ["不满", "有点生气", "不爽", "不高兴"]
+        },
+        {
+          "level_id": "angry_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的生气感，如生气、愤怒",
+          "representative_words": ["生气", "愤怒", "气愤", "恼火"]
+        },
+        {
+          "level_id": "angry_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的愤怒感，如暴怒、很生气",
+          "representative_words": ["暴怒", "很生气", "愤慨", "怒火中烧"]
+        },
+        {
+          "level_id": "angry_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的愤怒感，如狂怒、气炸了",
+          "representative_words": ["狂怒", "气炸了", "暴跳如雷", "怒不可遏"]
+        }
+      ]
+    },
+    {
+      "category_id": "surprised",
+      "category_name": "惊讶类",
+      "description": "表达惊讶、震惊、意外等情感",
+      "intensity_levels": [
+        {
+          "level_id": "surprised_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的好奇感，如好奇、有点意外",
+          "representative_words": ["好奇", "有点意外", "奇怪", "咦"]
+        },
+        {
+          "level_id": "surprised_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的惊讶感，如惊讶、意外",
+          "representative_words": ["惊讶", "意外", "吃惊", "没想到"]
+        },
+        {
+          "level_id": "surprised_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的震惊感，如震惊、很意外",
+          "representative_words": ["震惊", "很意外", "惊呆了", "不敢相信"]
+        },
+        {
+          "level_id": "surprised_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的震撼感，如震撼、完全震惊",
+          "representative_words": ["震撼", "完全震惊", "惊呆了", "天啊"]
+        }
+      ]
+    },
+    {
+      "category_id": "relaxed",
+      "category_name": "平静类",
+      "description": "表达平静、放松、淡定等情感",
+      "intensity_levels": [
+        {
+          "level_id": "relaxed_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的平静感，如还好、一般",
+          "representative_words": ["还好", "一般", "正常", "没什么"]
+        },
+        {
+          "level_id": "relaxed_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的放松感，如放松、平静",
+          "representative_words": ["放松", "平静", "安静", "舒服"]
+        },
+        {
+          "level_id": "relaxed_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的淡定感，如淡定、很平静",
+          "representative_words": ["淡定", "很平静", "从容", "泰然"]
+        },
+        {
+          "level_id": "relaxed_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的超脱感，如超脱、完全放松",
+          "representative_words": ["超脱", "完全放松", "禅定", "无欲无求"]
+        }
+      ]
+    },
+    {
+      "category_id": "confused",
+      "category_name": "困惑类",
+      "description": "表达困惑、迷茫、疑惑等情感",
+      "intensity_levels": [
+        {
+          "level_id": "confused_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的疑惑感，如疑惑、有点不懂",
+          "representative_words": ["疑惑", "有点不懂", "奇怪", "怎么回事"]
+        },
+        {
+          "level_id": "confused_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的困惑感，如困惑、不明白",
+          "representative_words": ["困惑", "不明白", "搞不懂", "糊涂"]
+        },
+        {
+          "level_id": "confused_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的迷茫感，如迷茫、很困惑",
+          "representative_words": ["迷茫", "很困惑", "一头雾水", "不知所措"]
+        },
+        {
+          "level_id": "confused_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的混乱感，如混乱、完全懵了",
+          "representative_words": ["混乱", "完全懵了", "晕头转向", "不知道该怎么办"]
+        }
+      ]
+    },
+    {
+      "category_id": "disgusted",
+      "category_name": "厌恶类",
+      "description": "表达厌恶、反感、讨厌等情感",
+      "intensity_levels": [
+        {
+          "level_id": "disgusted_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的不喜欢感，如不喜欢、不太好",
+          "representative_words": ["不喜欢", "不太好", "不合适", "算了"]
+        },
+        {
+          "level_id": "disgusted_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的厌恶感，如厌恶、讨厌",
+          "representative_words": ["厌恶", "讨厌", "反感", "恶心"]
+        },
+        {
+          "level_id": "disgusted_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的厌恶感，如很讨厌、恶心",
+          "representative_words": ["很讨厌", "恶心", "恶心死了", "受不了"]
+        },
+        {
+          "level_id": "disgusted_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的憎恨感，如憎恨、恶心到极点",
+          "representative_words": ["憎恨", "恶心到极点", "想吐", "无法忍受"]
+        }
+      ]
+    },
+    {
+      "category_id": "expectant",
+      "category_name": "期待类",
+      "description": "表达期待、向往、渴望等情感",
+      "intensity_levels": [
+        {
+          "level_id": "expectant_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的期待感，如期待、希望",
+          "representative_words": ["期待", "希望", "想要", "盼望"]
+        },
+        {
+          "level_id": "expectant_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的向往感，如向往、很期待",
+          "representative_words": ["向往", "很期待", "渴望", "盼着"]
+        },
+        {
+          "level_id": "expectant_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的渴望感，如渴望、迫不及待",
+          "representative_words": ["渴望", "迫不及待", "急切", "非常想要"]
+        },
+        {
+          "level_id": "expectant_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的渴求感，如渴求、疯狂想要",
+          "representative_words": ["渴求", "疯狂想要", "梦寐以求", "求之不得"]
+        }
+      ]
+    },
+    {
+      "category_id": "fearful",
+      "category_name": "恐惧类",
+      "description": "表达害怕、恐惧、紧张等情感",
+      "intensity_levels": [
+        {
+          "level_id": "fearful_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的不安感，如紧张、有点害怕",
+          "representative_words": ["紧张", "有点害怕", "不安", "担心"]
+        },
+        {
+          "level_id": "fearful_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的恐惧感，如害怕、恐惧",
+          "representative_words": ["害怕", "恐惧", "惊慌", "胆怯"]
+        },
+        {
+          "level_id": "fearful_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的恐惧感，如惊恐、很害怕",
+          "representative_words": ["惊恐", "很害怕", "恐慌", "吓坏了"]
+        },
+        {
+          "level_id": "fearful_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的恐惧感，如恐怖、吓死了",
+          "representative_words": ["恐怖", "吓死了", "毛骨悚然", "惊魂未定"]
+        }
+      ]
+    },
+    {
+      "category_id": "ashamed",
+      "category_name": "羞愧类",
+      "description": "表达羞愧、尴尬、难为情等情感",
+      "intensity_levels": [
+        {
+          "level_id": "ashamed_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的不好意思，如害羞、有点尴尬",
+          "representative_words": ["害羞", "有点尴尬", "不好意思", "脸红"]
+        },
+        {
+          "level_id": "ashamed_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的羞愧感，如羞愧、尴尬",
+          "representative_words": ["羞愧", "尴尬", "难为情", "惭愧"]
+        },
+        {
+          "level_id": "ashamed_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的羞愧感，如很羞愧、非常尴尬",
+          "representative_words": ["很羞愧", "非常尴尬", "羞耻", "无地自容"]
+        },
+        {
+          "level_id": "ashamed_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的羞愧感，如羞愧难当、无颜见人",
+          "representative_words": ["羞愧难当", "无颜见人", "抬不起头", "想找个地缝钻进去"]
+        }
+      ]
+    },
+    {
+      "category_id": "proud",
+      "category_name": "自豪类",
+      "description": "表达自豪、骄傲、得意等情感",
+      "intensity_levels": [
+        {
+          "level_id": "proud_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的自豪感，如有点得意、还不错",
+          "representative_words": ["有点得意", "还不错", "挺好的", "满意"]
+        },
+        {
+          "level_id": "proud_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的自豪感，如自豪、骄傲",
+          "representative_words": ["自豪", "骄傲", "得意", "自满"]
+        },
+        {
+          "level_id": "proud_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的自豪感，如非常自豪、很骄傲",
+          "representative_words": ["非常自豪", "很骄傲", "洋洋得意", "飘飘然"]
+        },
+        {
+          "level_id": "proud_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的自豪感，如志得意满、趾高气扬",
+          "representative_words": ["志得意满", "趾高气扬", "春风得意", "得意忘形"]
+        }
+      ]
+    },
+    {
+      "category_id": "worried",
+      "category_name": "忧虑类",
+      "description": "表达忧虑、担忧、焦虑等情感",
+      "intensity_levels": [
+        {
+          "level_id": "worried_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的担心，如有点担心、牵挂",
+          "representative_words": ["有点担心", "牵挂", "顾虑", "挂念"]
+        },
+        {
+          "level_id": "worried_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的担忧感，如担忧、忧虑",
+          "representative_words": ["担忧", "忧虑", "焦虑", "发愁"]
+        },
+        {
+          "level_id": "worried_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的担忧感，如很担心、非常忧虑",
+          "representative_words": ["很担心", "非常忧虑", "焦虑不安", "忧心忡忡"]
+        },
+        {
+          "level_id": "worried_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的担忧感，如忧心如焚、提心吊胆",
+          "representative_words": ["忧心如焚", "提心吊胆", "心急如焚", "坐立不安"]
+        }
+      ]
+    },
+    {
+      "category_id": "grateful",
+      "category_name": "感激类",
+      "description": "表达感激、感谢、感恩等情感",
+      "intensity_levels": [
+        {
+          "level_id": "grateful_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的感谢，如谢谢、感谢",
+          "representative_words": ["谢谢", "感谢", "多谢", "有点感激"]
+        },
+        {
+          "level_id": "grateful_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的感激感，如感激、很感谢",
+          "representative_words": ["感激", "很感谢", "感恩", "谢意"]
+        },
+        {
+          "level_id": "grateful_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的感激感，如非常感激、深深感谢",
+          "representative_words": ["非常感激", "深深感谢", "感激不尽", "铭记在心"]
+        },
+        {
+          "level_id": "grateful_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的感激感，如感激涕零、感恩戴德",
+          "representative_words": ["感激涕零", "感恩戴德", "五体投地", "恩重如山"]
+        }
+      ]
+    },
+    {
+      "category_id": "lonely",
+      "category_name": "孤独类",
+      "description": "表达孤独、寂寞、落寞等情感",
+      "intensity_levels": [
+        {
+          "level_id": "lonely_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的孤独感，如有点孤单、冷清",
+          "representative_words": ["有点孤单", "冷清", "独自", "一个人"]
+        },
+        {
+          "level_id": "lonely_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的孤独感，如孤独、寂寞",
+          "representative_words": ["孤独", "寂寞", "孤单", "落寞"]
+        },
+        {
+          "level_id": "lonely_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的孤独感，如很孤独、非常寂寞",
+          "representative_words": ["很孤独", "非常寂寞", "孤寂", "形单影只"]
+        },
+        {
+          "level_id": "lonely_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的孤独感，如孤苦伶仃、举目无亲",
+          "representative_words": ["孤苦伶仃", "举目无亲", "茕茕孑立", "形影相吊"]
+        }
+      ]
+    },
+    {
+      "category_id": "wronged",
+      "category_name": "委屈类",
+      "description": "表达委屈、冤枉、屈辱等情感",
+      "intensity_levels": [
+        {
+          "level_id": "wronged_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的委屈感，如有点委屈、不公平",
+          "representative_words": ["有点委屈", "不公平", "心里不舒服", "有点憋屈"]
+        },
+        {
+          "level_id": "wronged_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的委屈感，如委屈、冤枉",
+          "representative_words": ["委屈", "冤枉", "屈辱", "憋屈"]
+        },
+        {
+          "level_id": "wronged_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的委屈感，如很委屈、非常冤枉",
+          "representative_words": ["很委屈", "非常冤枉", "窝囊", "憋屈难当"]
+        },
+        {
+          "level_id": "wronged_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的委屈感，如含冤、有口难辩",
+          "representative_words": ["含冤", "有口难辩", "万般无奈", "有苦难言"]
+        }
+      ]
+    },
+    {
+      "category_id": "remorseful",
+      "category_name": "忏悔类",
+      "description": "表达忏悔、悔恨、自责等情感",
+      "intensity_levels": [
+        {
+          "level_id": "remorseful_light",
+          "level_name": "轻度",
+          "intensity_score": 0.25,
+          "description": "轻微的后悔感，如有点后悔、不应该",
+          "representative_words": ["有点后悔", "不应该", "懊悔", "后悔"]
+        },
+        {
+          "level_id": "remorseful_moderate",
+          "level_name": "中度",
+          "intensity_score": 0.5,
+          "description": "明显的忏悔感，如忏悔、悔恨",
+          "representative_words": ["忏悔", "悔恨", "自责", "内疚"]
+        },
+        {
+          "level_id": "remorseful_strong",
+          "level_name": "重度",
+          "intensity_score": 0.75,
+          "description": "强烈的忏悔感，如很后悔、非常自责",
+          "representative_words": ["很后悔", "非常自责", "良心不安", "愧疚"]
+        },
+        {
+          "level_id": "remorseful_extreme",
+          "level_name": "极度",
+          "intensity_score": 1.0,
+          "description": "极度的忏悔感，如悔不当初、痛心疾首",
+          "representative_words": ["悔不当初", "痛心疾首", "追悔莫及", "心如刀割"]
+        }
+      ]
+    }
+  ]
+} 

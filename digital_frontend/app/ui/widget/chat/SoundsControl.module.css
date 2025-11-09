@@ -1,0 +1,22 @@
+.soundControlButton {
+  background-color: #4caf50; /* 绿色按钮背景 */
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.soundControlButton:hover {
+  background-color: #45a049; /* 鼠标悬浮时的按钮背景颜色 */
+  transform: scale(1.1); /* 鼠标悬浮时的放大效果 */
+}
+
+.icon {
+  font-size: 24px;
+}

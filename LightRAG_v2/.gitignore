@@ -1,0 +1,8 @@
+__pycache__
+*.egg-info
+dickens/
+dickens_ollama/
+book.txt
+env
+venv/
+*.log

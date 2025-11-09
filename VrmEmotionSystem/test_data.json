@@ -1,0 +1,3998 @@
+[
+  {
+    "text": "你今天无故扇了我一巴掌 我没有感觉疼 相反的是 我感觉你的手特别的冰冷 都怪我没有照顾好你",
+    "emotion_category": "悲伤类",
+    "intensity_level": "重度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "我真的是感动不起来，拿自己的命换别人的命，这个男孩真可怜亲眼目睹自己父亲的死亡，他倒是做了好人好事，但是自己的儿子怎么办，自己的妻子和父母怎么办那",
+    "emotion_category": "悲伤类",
+    "intensity_level": "中度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "希望孩子大人早日康复",
+    "emotion_category": "期待类",
+    "intensity_level": "轻度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "今天的阳光真舒服",
+    "emotion_category": "开心类",
+    "intensity_level": "轻度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "这是金地那家吗哈哈哈哈哈看着好像\",\"\",\"不是",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "呜呜呜 好可怜",
+    "emotion_category": "悲伤类",
+    "intensity_level": "重度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "顶起来让好医生看到",
+    "emotion_category": "期待类",
+    "intensity_level": "轻度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "大馋丫头哈哈哈哈\",\"\",\"",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "没有任何问题啊，张本这格局小了吧，这么敏感吗？尊重是相互的。张本就做到了？有意思，一天天的真能加戏！",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "医生宣布结果时，整个世界都灰暗了",
+    "emotion_category": "悲伤类",
+    "intensity_level": "极度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "陈楚生歌王实至名归",
+    "emotion_category": "开心类",
+    "intensity_level": "轻度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "一家人出去旅游，又不是醉驾，疲劳驾驶吗？真是天有不测风云，人有旦夕祸福",
+    "emotion_category": "困惑类",
+    "intensity_level": "轻度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "鹤岗真没必要，二十万哈尔滨买一套不香?配套比鹤岗强多了",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "乒乓球没有应该，都是非常优秀的运动员，输赢很正常。",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "没文化",
+    "emotion_category": "厌恶类",
+    "intensity_level": "轻度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "“那时候我们没有能力把这个信息传递出去，让全世界知道我们做了这样的一个事情。但是我们今天有能力做这个事情，所以我觉得我一定要加入进来。”以光影为舟，载着中国渔民壮举扬帆出海，驶向世界银幕。 朱一龙阿赑，全国上映，影院见。 ​​",
+    "emotion_category": "自豪类",
+    "intensity_level": "重度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "你让我深深的了解了一笑倾城这个词的意义，在看完照片后我不敢轻易评论，我怕那庸俗不堪的语言会玷污这世间少有的美感，但我还是评论了，觉得如果不能在这如此精彩的照片后边留下自己的伏笔，那将是我一生的遗憾。请原谅我的自私，无论用多么华丽的语言修饰，都无法形容照片的美感，太美了!请问……是刘亦菲吗？",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "钱包怎么在花盆后面？",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "感情的美好，往往就是这么简单又纯粹。董璇说‘想让时间静下来’，张维伊说‘镜头里的她’，这两句话真的太动人了。她们在彼此身边，像是找到了生活的宁静港湾。希望你们的未来，有更多这样轻松自在的时刻，愿幸福常驻，愿笑容常开。",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "推给团队的烂账让我收拾",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "二十多了，还不懂事，真是一方水土养一方人。",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "姐妹们我真的激动死了！作者还真让我谈上了😭😭😭打过视频，前不久也奔现了，真的超级温柔，而且对我还特别特别好！！完全就是我的理想型！！我真的哭死😭😭你们羡慕吗，羡慕的话也可以像我一样胡说八道",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "收到意外礼物",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "奶奶说腿疼更严重了",
+    "emotion_category": "忧虑类",
+    "intensity_level": "中度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "宝宝即将出生，满怀憧憬",
+    "emotion_category": "期待类",
+    "intensity_level": "重度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "有人用电梯运发臭的海鲜",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "站皓，这波张本格局小了",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "这司机必须枪毙",
+    "emotion_category": "愤怒类",
+    "intensity_level": "极度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "考古挖出外星文物？速围观",
+    "emotion_category": "惊讶类",
+    "intensity_level": "重度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "鹤岗重工业烤串",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "这一刻，我居然盼望女孩受点伤，好判对方刑事责任",
+    "emotion_category": "期待类",
+    "intensity_level": "重度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "当众念错字还不自知",
+    "emotion_category": "厌恶类",
+    "intensity_level": "轻度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "在我们相识的这段时光里，我慢慢喜欢上了你，你讲题的时候其实我都没有听进去，因为我满脑子都是你噗嗤噗嗤的睫毛，张开又闭上的卡姿兰大眼睛，嫩到可以掐出水的苹果肌，鼻子挺的让人想在上面滑滑梯，粉红的嘴唇是上带有一些死皮，应该是缺少我湿流的亲吻。以及你身上有一种很特殊的气质，别人看不出来，但我一眼就看出来了，因为你一直活在我的眼里，如果你是我的隐形眼镜，那我愿意让你一直在我的眼睛里。我不是一个很好的人但一定会坚定的走向你，在我最喜欢你的这一刻，把我的心意传达给你。如果你愿意的话可不可以跟我在一起。\"",
+    "emotion_category": "期待类",
+    "intensity_level": "极度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "有些历史应该被更多人记住，这是电影东极岛的使命，加油！",
+    "emotion_category": "期待类",
+    "intensity_level": "重度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "鹰酱，大毛，东大，欧盟，蓝星的四角关系。鹰酱和大毛走近，必然会导致东大和欧盟也趋近，这样才能维系平衡关系。东大不会掺和鹰酱和大毛的“苟合”，“得罪”欧盟得不偿失。",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "周末躺平，拒绝内卷",
+    "emotion_category": "平静类",
+    "intensity_level": "重度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "天有不测风云，人有旦夕祸福。",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "爆冷？呵呵",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "万一特朗普扣押了普京交给海牙",
+    "emotion_category": "忧虑类",
+    "intensity_level": "中度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "追星族狠狠羡慕了",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "我是店员，昨天立秋爆单好多人都在发骑手随便给拿了个，而且还不是批评骑手，是夸，我就不理解了，随便拿那拿的这个人的餐怎么办？我们只是打工的，一般没办法重新做，要不然我们赔餐损，然后其他骑手好好拿不偷餐，结果他的餐就没了。一般这种偷餐的骑手我们找不到，只能在送货的骑手和我们这边找一个赔，我们又做错什么了，那个好好送餐的骑手又做错什么了。而且我们每个都会做，不会因为单多就不做了，昨天饿了么还是出餐后安排骑手，我们还安排店员帮骑手找餐，就怕拿错，可是昨天一堆骑手找都不找，随便拿，我追都追不上，追上还把我甩开，被偷餐的骑手来我这闹，顾客也闹，很糟心\",\"\",\"说来说去还是怪平台导致的现象，你们辛苦，骑手也怕超时扣钱，虽然可以上报两次出餐慢无责取消，但是必须在店里等时间到了才能上报，后面的订单也会超时，而且这也是小部分的店家说的随便拿才有的这种风气",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "俄罗斯没有那个能耐，守住乌克兰的土地，俄罗斯的领土也面对着被占领，特朗普会见普京只是走一个过场，一方面敲打印度，一方面维持良好的国际影响，特朗普还真不希望俄突然不打了，这样美国也没啥好处，他只是尝试俄罗斯的底线而已，或是拖延时间，制造美俄亲密的假象。",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "深夜病中送药的情谊铭记在心",
+    "emotion_category": "感激类",
+    "intensity_level": "重度",
+    "label": 12,
+    "category_id": "grateful",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "叫叫叫天天就会叫谁跟你官宣了",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "房间里唯一的声音是钟表在走动",
+    "emotion_category": "孤独类",
+    "intensity_level": "中度",
+    "label": 13,
+    "category_id": "lonely",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "首要任务是赶紧把孩子送到大医院抢救，不要耽误抢救时间啊！",
+    "emotion_category": "忧虑类",
+    "intensity_level": "中度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "笑容的那份感染力也是挺多的没错了",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "喜不喜欢闷骚的？我尿被窝里了。嗯？说话！",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "鹤岗百万元高档小区的出现，是资源型城市转型的缩影。通过品质升级重塑形象，吸引增量人口。然而，其成功与否仍需观察市场接受度、配套完善度及产业支撑力的协同进展。对购房者而言，需理性权衡\"\"低价房\"\"的性价比与\"\"高价房\"\"的长期价值。",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "拘小节而无大义",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "东方睡狮的觉醒，不只是在松软的大地，插翅遨游已不再是AI的神话！龙人们，看好吧！",
+    "emotion_category": "自豪类",
+    "intensity_level": "重度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "一架架高耸入云的火箭，一颗颗星空闪耀的卫星，都是祖国强大的标志与强硬的真理！",
+    "emotion_category": "自豪类",
+    "intensity_level": "中度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "谢谢大家的喜欢，在此也声明一下，我是博主的女朋友，我们是普普通通的小情侣，很幸运遇见彼此，我们很幸福，请大家注意私信尺度再次谢谢！虽然他会极力澄清说不是，但是嘴长在我身上，我说是就是",
+    "emotion_category": "感激类",
+    "intensity_level": "中度",
+    "label": 12,
+    "category_id": "grateful",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "换我会报警吧",
+    "emotion_category": "忧虑类",
+    "intensity_level": "中度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "难怪选了加入日本国籍，原来本应该是日本人",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "贾玲瘦了以后，好看多了",
+    "emotion_category": "开心类",
+    "intensity_level": "轻度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "看到虐待动物，强烈反感",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "录取通知书到了！全家抱头痛哭谁懂",
+    "emotion_category": "开心类",
+    "intensity_level": "极度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "“1049年新中国成立”，“0.01%是千分之一”",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "北京日报真是坏事做尽",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "小日子逼事真多",
+    "emotion_category": "厌恶类",
+    "intensity_level": "极度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "这又是大神级的人物，不是酒驾就是把油门当刹车了，可拎这一家人了，必须以命抵命，严惩凶手。",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "ber……去鹤岗买房的不就图性价比么？如果百万元了那可以有其他更多更好的选择吧……",
+    "emotion_category": "惊讶类",
+    "intensity_level": "中度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "这还打包了啊",
+    "emotion_category": "惊讶类",
+    "intensity_level": "轻度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "哲学问题让人头大",
+    "emotion_category": "困惑类",
+    "intensity_level": "重度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "孕检预约下周出结果",
+    "emotion_category": "期待类",
+    "intensity_level": "中度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "那些出门薅人东西的真是奇葩，前几天去取快递，就进店里一两分钟，绑箱子的捆扎绳子居然被人拿了！！！一根几毛钱的绳子，至于嘛……都不好意思为几毛钱去看驿站的监控，但是毕竟要用到。",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "现在车祸太多的原因就是撞死人不偿命，如果法律法规撞死人偿命，我相信车祸不会发生",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "胳膊始终拗不过大腿的",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "终于看到爆冷这个词了",
+    "emotion_category": "开心类",
+    "intensity_level": "轻度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "洗衣标签三角形符号查不到",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "运动员上热搜规律“✘✘✘爆冷，无缘✘✘强”",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "看着咱们国家一次次在航天领域搞出大动作，心里真是又骄傲又激动！真心祝愿祖国越来越强大，科技越来越牛，在探索宇宙的路上越走越远，让咱们老百姓的日子也跟着越来越有奔头！",
+    "emotion_category": "自豪类",
+    "intensity_level": "中度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "有道理，非常符合西方经济学",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "食人魔故事，毛骨悚然",
+    "emotion_category": "恐惧类",
+    "intensity_level": "重度",
+    "label": 8,
+    "category_id": "fearful",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "必须按故意杀人罪论处",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "公园长椅摇晃着哼歌",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "这个真喷不了 正脸像我老婆 侧脸像我老婆左上脸像我老婆 右上脸像我老婆 左下脸像我老婆右下脸像我老婆 头顶像我老婆发际线像我老婆 下颚线像我老婆 头发丝像我老婆",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "遮沙避风了",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "解出数学难题的满足感",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "改变人类文明进程",
+    "emotion_category": "自豪类",
+    "intensity_level": "极度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "他还是那么帅，好怀念和他同居的日子，我睡在床上，他贴在墙上",
+    "emotion_category": "悲伤类",
+    "intensity_level": "轻度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "日本人翻译的嘛",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "不知道他在敏感什么",
+    "emotion_category": "厌恶类",
+    "intensity_level": "轻度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "美俄往来过于频繁，对中国来讲也不一定是什么好事。必须警惕！",
+    "emotion_category": "忧虑类",
+    "intensity_level": "极度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "对二鬼子客气个屁",
+    "emotion_category": "愤怒类",
+    "intensity_level": "重度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "\"我艹！膝盖放这我高低跪个三天三夜的\",",
+    "emotion_category": "惊讶类",
+    "intensity_level": "重度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "少伤亡…..这是正道！",
+    "emotion_category": "开心类",
+    "intensity_level": "轻度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "刚刚亲属卡扣了七块钱，看你买奶油火鸡面了，你吃得开心就好，我晚上啃馒头喽",
+    "emotion_category": "委屈类",
+    "intensity_level": "轻度",
+    "label": 14,
+    "category_id": "wronged",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "长见识了",
+    "emotion_category": "惊讶类",
+    "intensity_level": "中度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "出卖乌克兰、北约的利益，放松对俄制裁，减少对中的依赖。",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "请原谅我的私心 真不希望他去救 儿子一生的痛啊",
+    "emotion_category": "悲伤类",
+    "intensity_level": "中度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "这就是拍这电影的意义！让全世界知道中国人的壮举！",
+    "emotion_category": "自豪类",
+    "intensity_level": "中度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "被揭穿撒谎时脸烧得发烫",
+    "emotion_category": "羞愧类",
+    "intensity_level": "极度",
+    "label": 9,
+    "category_id": "ashamed",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "手机突然提示系统异常，完全不知道该怎么办",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "这都不能用打错来找补了，a和g离得多远啊，这可没法解释",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "电梯突然晃动了一下",
+    "emotion_category": "恐惧类",
+    "intensity_level": "轻度",
+    "label": 8,
+    "category_id": "fearful",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "入侵物种，就是吃了也不犯法",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "我读初中，每个星期五我爸都开着三轮车载着猪到街上卖，然后很随意的冲一下车就到学校门口接我，被同学嘲笑，那会我也觉得可丢人了，现在我爸都说我呢，说以前没有车的家庭那么多，我开着三轮车来接你，你还嫌弃",
+    "emotion_category": "委屈类",
+    "intensity_level": "轻度",
+    "label": 14,
+    "category_id": "wronged",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "越卖越贵的话那我干嘛还看你？",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "婚礼录像笑得真傻",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "吵架时说你不配做母亲",
+    "emotion_category": "忏悔类",
+    "intensity_level": "重度",
+    "label": 15,
+    "category_id": "repentant",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "特别有意义的一部电影",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "给点颜色就找不到北了",
+    "emotion_category": "愤怒类",
+    "intensity_level": "重度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "特朗普可千万不要把普京骗去阿拉斯加抓起来。",
+    "emotion_category": "忧虑类",
+    "intensity_level": "中度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "恶心抵制芒果台所有综艺！",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "支持女孩不和解走法律程序，用法律武器打击对方家长恶贯满盈嚣张气焰为止。",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "地铁咸猪手！已报警！",
+    "emotion_category": "愤怒类",
+    "intensity_level": "重度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "我刚开始还以为他是坏人，我真该鼠啊",
+    "emotion_category": "忏悔类",
+    "intensity_level": "重度",
+    "label": 15,
+    "category_id": "repentant",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "这就是领导人的能力。普京大帝。",
+    "emotion_category": "自豪类",
+    "intensity_level": "中度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "不负责任",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "我看是张本智和一点都不懂尊重，还在那学王教练的动作，回来还跟自己教练学样子，张狂的很",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "礼",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "嵩哥后面这不得都是甜歌",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "我其实并没有被主播迷倒 我就是在跟她博弈 装作被她迷的神魂颠倒 其实都是我计划里的一部分 一切都在按照计划进行 你们都不要说了我其实自有安排",
+    "emotion_category": "自豪类",
+    "intensity_level": "中度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "这个女孩做的太对了，值得表扬。这个案例太好了，孩子太小没有关系是你们大人打人了，一定不能放过。",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "调监控查车牌追回呀",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "半夜接到老妈住院的通知",
+    "emotion_category": "忧虑类",
+    "intensity_level": "重度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "生日独自吃蛋糕，求安慰",
+    "emotion_category": "孤独类",
+    "intensity_level": "重度",
+    "label": 13,
+    "category_id": "lonely",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "好可爱啊",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "家乡因我的提案建了新桥",
+    "emotion_category": "自豪类",
+    "intensity_level": "重度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "只字未提肇事者！！！！男？女？年龄？单位？车型？等等",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "某些游客 不会游泳 能不能远离海滩 ，不要害别人去救你",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "求妆教，妆教没有调教也行",
+    "emotion_category": "期待类",
+    "intensity_level": "中度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "吃了不怕折寿吗",
+    "emotion_category": "困惑类",
+    "intensity_level": "轻度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "听朱一龙讲创作，心里总有很安静的感觉，有追求有责任人心也有能力的人，让我敬佩",
+    "emotion_category": "开心类",
+    "intensity_level": "轻度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "不为竞技，只为真诚，歌王实至名归。",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "祈祷上天保佑一家人",
+    "emotion_category": "期待类",
+    "intensity_level": "轻度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "妮儿，在干甚么呢？俺想你嘞，能不能给俺发个扣扣消息，俺这一天就盼着泥这一条消息，泥能给俺发一发，说说心里话不？俺一天不跟你说，俺一天就想滴不行，想滴不行俺就干不了活，干不了活俺咋赚钱养泥嘞，妮儿，就给俺发条消息吧，俺真滴忒想你",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "把滚烫的咖啡泼到别人裙子居然还在笑",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "太牛了",
+    "emotion_category": "惊讶类",
+    "intensity_level": "轻度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "没看见队伍尾巴吗",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "路面杀手太多，驾照准入门槛要提高再提高啊。",
+    "emotion_category": "忧虑类",
+    "intensity_level": "中度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "说明书都是英文术语，每个字都认识但连起来就看不懂了",
+    "emotion_category": "困惑类",
+    "intensity_level": "重度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "\"“你的朋友都是流氓，即便你不是流氓，以后也会成为流氓。”——李显龙。",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "闻到异味，皱眉头",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "“二普”见面对中国并不是什么好事，中国应从各方面提前做好准备，这个世界从来就没有永远的朋友，不能太相信普京了。",
+    "emotion_category": "忧虑类",
+    "intensity_level": "中度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "你个孩子啊认不清祖宗啊，别得瑟",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "让全世界知道中国人的壮举，就是电影《东极岛》的意义期待更多人知道！",
+    "emotion_category": "自豪类",
+    "intensity_level": "重度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "丧尸围城！最后直播",
+    "emotion_category": "恐惧类",
+    "intensity_level": "重度",
+    "label": 8,
+    "category_id": "fearful",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "啥米这么难洗啊",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "我今天吃个烧腊饭都爆单，真无语了\",\"\",\"",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "让全世界看到中国渔民的血性",
+    "emotion_category": "期待类",
+    "intensity_level": "中度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "正常发挥啊，水平差不多.",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "\"和大家说一下亲吻是什么感觉",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "一个月物业费413",
+    "emotion_category": "惊讶类",
+    "intensity_level": "重度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "老姐姐笑的开心我也好开心",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "看这段有被震撼到，多年的心酸和思念在这间房子里被具象化",
+    "emotion_category": "悲伤类",
+    "intensity_level": "轻度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "这男的那好了…长得一般，情绪价值也提供不了，真的不理解",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "宝宝你其实妆照不比那些大网红差 只是缺点流量 这样吧 我们拍点情侣视频运营运营",
+    "emotion_category": "期待类",
+    "intensity_level": "中度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "联系做牌子的没脑？做牌子的没脑？挂牌子的没脑？错的还不是一个字母，只能说故意而为之。",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "恋童癖出狱！这种人渣该化学阉割",
+    "emotion_category": "愤怒类",
+    "intensity_level": "极度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "建议彻查",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "我儿子七岁，刚准备上一年级，他爸爸现在重症监护室，也不行了……都是命",
+    "emotion_category": "悲伤类",
+    "intensity_level": "重度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "看那猖狂样",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "特别有意义的电影",
+    "emotion_category": "开心类",
+    "intensity_level": "轻度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "基本上没大陆什么事了",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "核警报响了！该囤什么",
+    "emotion_category": "忧虑类",
+    "intensity_level": "极度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "老妈说最近常头晕",
+    "emotion_category": "忧虑类",
+    "intensity_level": "中度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "有去无回",
+    "emotion_category": "忧虑类",
+    "intensity_level": "极度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "坚韧自信的大女人，永远为贾玲的力量感心动！",
+    "emotion_category": "自豪类",
+    "intensity_level": "轻度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "你真对你家庭不负责",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "宝宝记得带上小书包 还有水壶妈妈给你装了热水 有点重自己要拿好别乱晃等会掉了砸到脚很痛的 妈妈已经和老师说了热水要把盖子打开晾一会 你先不要自己打开喝知道吗？很烫的 实在口渴的话和老师说 让老师用小盖子给你接温水喝 记得不要喝凉水 在学校要听老师的话 不要太调皮了 也不要到处乱跑 小心摔倒 幼儿园那么多小朋友如果和别人产生矛盾一定要记得和老师说 有什么不舒服的地方也一定要第一时间和老师说 要多吃点饭 妈妈知道你挑食 如果有什么不想吃的要和老师说 不能扔到地上 出汗了记得和老师说 让老师帮你换一下书包里的汗巾 你放学妈妈就来接你 给你带好吃的 在幼儿园要和其他小朋友友好相处 拜拜宝贝",
+    "emotion_category": "忧虑类",
+    "intensity_level": "极度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "如果有天你的狗走丢了 我将取而代之",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "孩子最近总说被同学排挤",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "那晚摔门而去伤透了母亲",
+    "emotion_category": "忏悔类",
+    "intensity_level": "中度",
+    "label": 15,
+    "category_id": "repentant",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "烈士以命相护",
+    "emotion_category": "感激类",
+    "intensity_level": "重度",
+    "label": 12,
+    "category_id": "grateful",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "只能说祝你成功吧",
+    "emotion_category": "期待类",
+    "intensity_level": "中度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "找出翻译的人",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "姐妹们这个我真谈过！！！他真的很帅很男人！！！声音特别特别特别特别好听会温柔的照顾我还会叫宝宝！！更重要的是他会和其他异性保持距离就对我一个人好！！！男人中的极品老公里的老公！！！！当然要是姐妹们羡慕我的话也可以像我一样乱讲",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "是否提醒乌克兰可以将乌东卖给俄罗斯！",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "想雇xxx当童工，可他成年了，只能当老工了",
+    "emotion_category": "悲伤类",
+    "intensity_level": "轻度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "说的有道理。",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "没有人懂牧吗，一匹孤傲的野狼在捍卫自己的领地，别看她这时静默蛰伏，一旦触及到她的领域，触犯到她的底线，就会突然惊射而起，紧咬侵略者的命脉，这是她的处世之道。",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "好美好美太平洋是我为你流的口水",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "你太自私了，每次你发自拍，会有多少人睡不着觉，你不在乎，有多少人饱受相思之痛，你不在乎，有多少人承受着所爱不得之苦，你不在乎，你只在乎你自己，就像我只在乎你一样自私",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "只能说祝你成功吧",
+    "emotion_category": "期待类",
+    "intensity_level": "中度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "这个奇葩错误不知道怎么产生的～不过许多地方的中英文对照，就是一些草台班子追求“形式”的结果，各种奇葩翻译、拼写错误层出不穷。有次饭局，有人玩梗互称“某total”，一问才知道他们去某企业参观，对方老总办公室门上的英文就是“Guo Total”",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "有的人真是，人家官宣它非要泼冷水。显得自己很智慧？认识他们吗就这么说话。就算看不惯也没必要在人家官宣的时候这么给人添堵吧？生活中也这样吗？人家结婚它去说那种话？",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "宝宝我爱你\"",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "拐杖的下场",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "这么萌服了 命都给你 命都给你 命都给你 命都给你 命都给你 命都给你 命都给你命都给你 命都给你 命都给你 命都给你 命都给你 命都给你 命都给你命都给你 命都给你 命都给你 命都给你 命都给你 命都给你 命都给你命都给你 命都给你 命都给你 命都给你 命都给你 命都给你 命都给你 命都给你 命都给你 命都给你 命都给你 命都给你 命都给你 命都给你命都给你 命都给你 命都给你 命都给你 命都给你 命都给你 命都给你命都给你 命都给你 命都给你 命都给你 命都给你 命都给你 命都给你命都给你 命都给你",
+    "emotion_category": "惊讶类",
+    "intensity_level": "极度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "川普：普京终于被俺给拿捏了！",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "我感觉会被吃掉的…在云南呀",
+    "emotion_category": "悲伤类",
+    "intensity_level": "中度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master♡master",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "真是巧啊，26个英文字母正好错的是g，正好还是咱的蔑称，键盘上a和g离的也不近吧",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "说错话脸红",
+    "emotion_category": "羞愧类",
+    "intensity_level": "极度",
+    "label": 9,
+    "category_id": "ashamed",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "刚收到朋友寄来的生日礼物，太惊喜了",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "现在驾照拿得太容易，有些人根本就不适合开车，强烈呼吁大幅提高驾照门槛，特别是文化水平门槛。",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "我们尊贵的媒体这么爱报道分析，怎么不报道分析一下王曼昱为什么一年没有主guan教了lian",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "俄罗斯为什么愿意与美国和解，因为俄罗斯的现状与美很大关系，美联合一众小弟制裁俄罗斯，俄就变成今天的囧状，如果美俄交好，不制裁俄罗斯，俄罗斯就可以好起来，也不用间接受制于中国。所以俄罗斯也是很想与美国鸠和。",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "被骗光积蓄，现在吃土度日",
+    "emotion_category": "悲伤类",
+    "intensity_level": "中度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "是的，我们应该永远记住，他是中国人的对手，更是敌人，什么也跨不过抹不去血海深仇，不要用什么竞技体育掩盖事实，事实就是他去参拜靖国神社",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "要幸福呀！！",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "被背叛，气得发抖",
+    "emotion_category": "愤怒类",
+    "intensity_level": "重度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "特别厉害！",
+    "emotion_category": "惊讶类",
+    "intensity_level": "重度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "老照片里看到早逝的父亲",
+    "emotion_category": "悲伤类",
+    "intensity_level": "重度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "为什么放马路上",
+    "emotion_category": "困惑类",
+    "intensity_level": "轻度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "前任求复合，隔夜饭吐出来",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "王皓正面拍过手了，本子是故意的吧，在日本人面前想表现什么呢？",
+    "emotion_category": "困惑类",
+    "intensity_level": "极度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "作为一个当地人，我只能深表歉意。对不起。",
+    "emotion_category": "忏悔类",
+    "intensity_level": "中度",
+    "label": 15,
+    "category_id": "repentant",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "姐姐官宣了！",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "教大家一个好办法，如果后座有小孩踢座椅，你就使劲往后靠座椅，专门在他吃饭的时候。",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "明明有的时候已经开始可怜他了，非得给自己拽下来",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "直接逮捕大结局",
+    "emotion_category": "开心类",
+    "intensity_level": "轻度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "背叛爱人，自我厌恶",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "建议女孩一定要坚持不和解。最好能刑事处理，大人有案底这孩子以后就没了害人的资本，减少给他人带来的社会风险！",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "多亏你帮我照看小猫",
+    "emotion_category": "感激类",
+    "intensity_level": "中度",
+    "label": 12,
+    "category_id": "grateful",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "为什么管不住熊孩子了，因为熊家长自己都管不好自己！家长现在不管，进入到社会上有人替它们管！到那个时候就不是温言软语了！呼完它的左脸再呼右脸！\"",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "人家儿子怎么办",
+    "emotion_category": "困惑类",
+    "intensity_level": "重度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "这就是拳头的厉害，毛主席早就说过，枪杆子里面出政权，再大的恶势力也禁不住枪杆子",
+    "emotion_category": "自豪类",
+    "intensity_level": "中度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "屁股歪了",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "现在祖国真是越来越厉害了，发射卫星提前都不说了，说发射就发射，发射频率也越来越高，厉害了，我的国",
+    "emotion_category": "自豪类",
+    "intensity_level": "中度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "他参拜靖国神社的时候谈尊重了吗",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "火星殖民失败，最后日志",
+    "emotion_category": "孤独类",
+    "intensity_level": "重度",
+    "label": 13,
+    "category_id": "lonely",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "上天保佑一下这个家庭吧🙏",
+    "emotion_category": "期待类",
+    "intensity_level": "中度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "啊 孩子得多大的阴影。多痛啊！",
+    "emotion_category": "悲伤类",
+    "intensity_level": "中度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "想必这乌龟怕是命不久矣",
+    "emotion_category": "悲伤类",
+    "intensity_level": "中度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "希望小孩能挺过去，一家人才有希望",
+    "emotion_category": "期待类",
+    "intensity_level": "重度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "蒙冤入狱，悲愤交加",
+    "emotion_category": "委屈类",
+    "intensity_level": "极度",
+    "label": 14,
+    "category_id": "wronged",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "这才是真正的引导型恋人，把我引进婚姻的殿堂。",
+    "emotion_category": "感激类",
+    "intensity_level": "中度",
+    "label": 12,
+    "category_id": "grateful",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "快递又被随意扔在门口，包装都破了",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "校核，核对，审核，批准都是谁呀",
+    "emotion_category": "困惑类",
+    "intensity_level": "轻度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "这样的事不能再轻拿轻放了，家长不给孩子立规矩就让执法部门给家长立规矩，要求严惩家长。",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "是不是温州人又去鹤岗炒房了",
+    "emotion_category": "困惑类",
+    "intensity_level": "轻度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "就应该拍东极岛这种电影，让全世界知道中国人民二战时期的大义行为，为世界作出的贡献应该得到赞颂",
+    "emotion_category": "自豪类",
+    "intensity_level": "中度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "希望他俩能够一直幸福下去呀",
+    "emotion_category": "期待类",
+    "intensity_level": "重度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "他朝着王教练脱衣服就有礼貌了，去看看南京照相馆吧！",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "想起往事，有点失落",
+    "emotion_category": "悲伤类",
+    "intensity_level": "中度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "昨天看了东极岛，很好看，善良勇敢的渔民啊",
+    "emotion_category": "感激类",
+    "intensity_level": "中度",
+    "label": 12,
+    "category_id": "grateful",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "拿个金曲奖看看",
+    "emotion_category": "期待类",
+    "intensity_level": "中度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "做了所有工作，被骂的却总是我",
+    "emotion_category": "委屈类",
+    "intensity_level": "重度",
+    "label": 14,
+    "category_id": "wronged",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "谢谢",
+    "emotion_category": "感激类",
+    "intensity_level": "轻度",
+    "label": 12,
+    "category_id": "grateful",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "好棒啊",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "为了别人牺牲自己，留下儿子怎么办？救人可以但不可以牺牲自己，又不是战场上",
+    "emotion_category": "悲伤类",
+    "intensity_level": "中度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "毁约后竟拉黑所有联系方式",
+    "emotion_category": "悲伤类",
+    "intensity_level": "中度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "见义勇为荣誉称号有什么用，活着多好，以后老婆孩子怎么办",
+    "emotion_category": "忧虑类",
+    "intensity_level": "中度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "你太自私了，每次你发自拍，会有多少人睡不着觉，你不在乎，有多少人饱受相思之 痛，你不在乎，有多少人承受着所爱不得之苦，你不在乎，你只在乎你自己，就像我只在乎你一样自私",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "台风夜听到玻璃破碎声",
+    "emotion_category": "恐惧类",
+    "intensity_level": "中度",
+    "label": 8,
+    "category_id": "fearful",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "怎么不提肇事车主？这才是大家关心的",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "整天爆冷，有点别的词吗",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "现在是什么水平的都开个车，马路杀手太害人",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "耶啵的怒那 喜欢这么叫你吗？ㅋㅋㅋㅋ大发大发 我应在汉江悠悠 今夜月光简直是旁边死了个人也发现不了的程度啊…如果可以和怒那在月下共饮烧酒和泡菜的话那亲加是百分百的幸福了ㅠㅠ 怒那小心！ㅅㅂ真是疯了啊…怒那肯恰那哟？刀剑可是不长眼的啊…因为带着保护怒那的想法所以那样做了ㅎㅎ怒那请以后只留幸福的眼泪吧^^",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "这就是革命先辈想看到的当今社会\"",
+    "emotion_category": "厌恶类",
+    "intensity_level": "轻度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "一家子出游尽量别同乘一辆车，一架飞机。",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "天津管这种人叫事儿B",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "拍的太美了，男人看了来月经，女人看了发神经，这是植物人的闹铃，抑郁症的克星，帅到眼泪从嘴角流出淹成钱塘江大潮，是神，是我的玫瑰，照亮了我黑暗的生命，让我的世界有了意义，我飞跑我猛跳我在20楼的阳台跳起了探戈，让我意识到神确实存在，我被美到泪流不止从此世界不再缺水",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "领导明明知情却保持沉默",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "最后那个父子俩相望的镜头，说不上哪里好，但是看到那个镜头我就爆哭",
+    "emotion_category": "悲伤类",
+    "intensity_level": "中度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "地铁坐过站好多站才发觉",
+    "emotion_category": "忏悔类",
+    "intensity_level": "中度",
+    "label": 15,
+    "category_id": "repentant",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "老普认输了，巴不得谈判，去华盛顿都可以。",
+    "emotion_category": "厌恶类",
+    "intensity_level": "轻度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "有别的词吗天天爆冷北京日报",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "我们中国人大义，这次我们讲给世界听",
+    "emotion_category": "自豪类",
+    "intensity_level": "重度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "chingchong",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "怎么拿的，你懂我懂，大家心里都有数",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "176平米三房？都是弱智吧？",
+    "emotion_category": "惊讶类",
+    "intensity_level": "重度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "这可能就是低学历关系户占据了相关岗位造成的",
+    "emotion_category": "厌恶类",
+    "intensity_level": "轻度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "俄美会谈，乌克兰和欧盟当菜",
+    "emotion_category": "忧虑类",
+    "intensity_level": "重度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "通讯录翻完没有能拨的号",
+    "emotion_category": "悲伤类",
+    "intensity_level": "轻度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "说实话，资本要硬捧曾经的冠军，可惜代表作不多，人也没有特色，湖南台冠军都拿遍了又如何，人气和实力都太低了",
+    "emotion_category": "厌恶类",
+    "intensity_level": "轻度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "这种错误都能犯",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "G跟A在键盘上的位置相差不是一格两格，很难讲不是故意的",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "能当间谍的不会表现得这么明显",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "孩子真可怜在学校被同学们嘲笑只是提出自己的需求，回家了还得遭一顿骂",
+    "emotion_category": "悲伤类",
+    "intensity_level": "中度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "悠悠的说一句，当初燕郊3-5万的房子，如今5000没人要",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "除了芒果还能拿啥",
+    "emotion_category": "厌恶类",
+    "intensity_level": "轻度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "x字开头✨x字结尾 💞撑起了我的整个青春💗她👋是我一辈子的信仰🥰这两个字看起来太独特💗你若折她翅膀👈我必毁你整个天堂",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "致敬善良有血性的中国人！",
+    "emotion_category": "感激类",
+    "intensity_level": "中度",
+    "label": 12,
+    "category_id": "grateful",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "哎，不建议这样做。自己的儿子和老人怎么办？",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "感情稳定又低调，不炒作不张扬，这样的相处模式太舒服了",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "愿孩子大人都平安",
+    "emotion_category": "期待类",
+    "intensity_level": "轻度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "2019至2024年，鹤岗二手房成交量新增一万套。同时，外地人购房规模显著扩大，2019年购房1134套，2024年升至5680套，套数增长近4倍。这意味着，每三套房屋交易中，就有一套为新鹤岗人所购。",
+    "emotion_category": "平静类",
+    "intensity_level": "重度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "好厉害",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "美国步入解体的前夜！",
+    "emotion_category": "忧虑类",
+    "intensity_level": "重度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "上当后悔，再上当再后悔，直到幻想灭亡",
+    "emotion_category": "厌恶类",
+    "intensity_level": "轻度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "川普设宴，意在捕鲸。",
+    "emotion_category": "忧虑类",
+    "intensity_level": "极度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "祝愿一家人平安无事，更祝福小女孩脱离危险早日康复",
+    "emotion_category": "期待类",
+    "intensity_level": "轻度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "药瓶新版本说明太简略",
+    "emotion_category": "厌恶类",
+    "intensity_level": "轻度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "看到他们挽手逛街的样子好自然",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "感情一直这么好，希望能长久走下去",
+    "emotion_category": "期待类",
+    "intensity_level": "重度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "绩效全优却被裁员，呵呵",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "哇哇",
+    "emotion_category": "惊讶类",
+    "intensity_level": "轻度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "胜败乃兵家常事",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "烛光下写着给十年后的信",
+    "emotion_category": "期待类",
+    "intensity_level": "中度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "看着属于我的功劳被人领走却说不出话",
+    "emotion_category": "委屈类",
+    "intensity_level": "重度",
+    "label": 14,
+    "category_id": "wronged",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "许嵩不怕川渝暴龙呀",
+    "emotion_category": "惊讶类",
+    "intensity_level": "中度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "每一步都走的扎实，用了多少精力心血，观众能评判",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "希望孩子平安无事！祈求主保佑你们",
+    "emotion_category": "期待类",
+    "intensity_level": "重度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "十年后才鼓起勇气说声对不起",
+    "emotion_category": "忏悔类",
+    "intensity_level": "重度",
+    "label": 15,
+    "category_id": "repentant",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "我们不是生活在一个和平的世界，只是有幸生活在一个强大的、和平的、安全的新中国！",
+    "emotion_category": "自豪类",
+    "intensity_level": "重度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "幽默",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "车祸，都是驾驶技术不合格的人造成的！驾驶证是怎么获得的？",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "我是四个孩子的父亲，我坚决支持女孩的维权，坚决支持严肃处理男孩一家人。换社会公平，让你我他的权益受保障。",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "不觉得有什么问题。群居性，成长都有这个阶段。",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "被救上来的人要对人家负责",
+    "emotion_category": "期待类",
+    "intensity_level": "中度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "快买俄股，将爆涨。快买俄币，将暴升。",
+    "emotion_category": "期待类",
+    "intensity_level": "中度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "主要离大伙儿都近，方便",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "谢谢你送我回家",
+    "emotion_category": "感激类",
+    "intensity_level": "中度",
+    "label": 12,
+    "category_id": "grateful",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "实至名归",
+    "emotion_category": "开心类",
+    "intensity_level": "轻度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "修正所有错别字",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "最后一次机会没去看爷爷",
+    "emotion_category": "忏悔类",
+    "intensity_level": "重度",
+    "label": 15,
+    "category_id": "repentant",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "减肥后玲玲姐状态太棒啦！肥肉都炒菜了！身心更健康",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "代人受过还被说能力差",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "挺好的 快好好休息吧。输了就输了。",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "整了半天，事故原因一字未提",
+    "emotion_category": "愤怒类",
+    "intensity_level": "重度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "看来俄罗斯也害怕中国的强大。",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "人皮恶魔，不配为人",
+    "emotion_category": "愤怒类",
+    "intensity_level": "重度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "朱一龙说第一次知道这一真实事件时“很震惊”，“那时候我们没有能力把这个信息传递出去，让全世界知道我们做了这样的一个事情。但是我们今天有能力做这个事情，所以我觉得我一定要加入进来。” 正在热映，朱一龙阿赑，影院见",
+    "emotion_category": "自豪类",
+    "intensity_level": "中度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "你看他拎乌龟的手法，那是拿回家养的吗？只有拎肉才那么拎，不赶紧报警发网上有啥用",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "失控车一定是电车，油车不可能失控，除非驾驶人有病",
+    "emotion_category": "愤怒类",
+    "intensity_level": "重度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "敢抓普京估计还没生出来呢？",
+    "emotion_category": "愤怒类",
+    "intensity_level": "重度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "男的好丑",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "夜深人静想家",
+    "emotion_category": "孤独类",
+    "intensity_level": "重度",
+    "label": 13,
+    "category_id": "lonely",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "AI取代工作？中年危机",
+    "emotion_category": "忧虑类",
+    "intensity_level": "中度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "就在我眼前发生，太惨了，爸爸抱着孩子一个劲的喊，救护车怎么还不到……",
+    "emotion_category": "悲伤类",
+    "intensity_level": "极度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "嵩哥是真爱逛街啊",
+    "emotion_category": "开心类",
+    "intensity_level": "轻度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "言之有理",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "专利转让金到账短信",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "去鹤岗不就是觉得这点房子便宜吗开发这种高档小区的意义何在？周围设施？气候环境？",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "地铁坐反方向，我是路痴",
+    "emotion_category": "羞愧类",
+    "intensity_level": "中度",
+    "label": 9,
+    "category_id": "ashamed",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "当个笑话看过就行了，这种行为还是不对的\",\"\",\"",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "你可以说我贪，但你不能说我不会抢更不能说我慢\",\"只要有打赏命都给你豁出去\",\"哈哈哈哈哈哈哈哈",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "我买了只乌龟，卖家说这玩意儿养得越大越值钱，就当一项投资吧",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "好电影应该被更多人看到。",
+    "emotion_category": "期待类",
+    "intensity_level": "中度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "怕是有去无回啊，普大帝可别忘了，你还再被全球通缉这哩，还敢去漂亮国见面",
+    "emotion_category": "忧虑类",
+    "intensity_level": "中度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "十年研究即将揭晓，心跳加速",
+    "emotion_category": "期待类",
+    "intensity_level": "重度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "\"肇事者，实在可恶",
+    "emotion_category": "愤怒类",
+    "intensity_level": "重度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "初中时候放假我爸开着三轮车来接我，路上都是小车，当时真的觉得很丢人，所以很理解这位闺女，在这个阶段是种正常的心理吧，人总是要有各个阶段的不同，包容理解",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "买到假货客服还拉黑！避雷这家店",
+    "emotion_category": "愤怒类",
+    "intensity_level": "重度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "？骑手找不到外卖抢一个我理解，让骑手多抢几杯我真的真的无语，真是什么人都有\",\"\",\"确实不太能理解，但是我不敢说，因为这是小红书",
+    "emotion_category": "恐惧类",
+    "intensity_level": "轻度",
+    "label": 8,
+    "category_id": "fearful",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "怎么就要到这种地方玩水？能不能安全玩水",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "看他丢乌龟进后备箱的那个样子，不像会是善待动物的人",
+    "emotion_category": "忧虑类",
+    "intensity_level": "轻度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "这种在家门口还这么大的应该能想到是别人养的吧",
+    "emotion_category": "困惑类",
+    "intensity_level": "轻度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "流浪三年的狗子回家了！哭成狗了呜呜",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "末日方舟船票紧握手中",
+    "emotion_category": "期待类",
+    "intensity_level": "重度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "坚韧自信闪闪发光她值得所有美好",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "母亲临终未见到，终生遗憾",
+    "emotion_category": "悲伤类",
+    "intensity_level": "极度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "写完日记合上笔盖的安心感",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "这场用生命托举生命的国际人道主义救援，让世界看到中国渔民的善良与勇敢。期待8.8全国上映的东极岛，用工业化电影彰显国际人道主义精神。",
+    "emotion_category": "期待类",
+    "intensity_level": "中度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "医生为手术错过女儿毕业式",
+    "emotion_category": "悲伤类",
+    "intensity_level": "轻度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "？",
+    "emotion_category": "困惑类",
+    "intensity_level": "轻度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "很好的贾玲感觉减肥之后就一直正能量满满",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "你拿人家乌龟干啥",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "外卖小哥冒雨送餐，辛苦了",
+    "emotion_category": "感激类",
+    "intensity_level": "重度",
+    "label": 12,
+    "category_id": "grateful",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "小时候好像是这样，因为还没有自己的三观，会很在意同学们的看法，最希望的就是完全融入群体，长大了就好了",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "ㅎㄹ...真的疯了 完全是 legend 啊ㅋㅋ这种程度真的不是天才吗 ㅅㅂ…做到这种程度的话就完全是神吧ㅠㅠ…以后也请一直幸福地生活下去吧♡ 今天完全展现出帅气的角度呢 是路过的蚂蚁都会惊叹的程度啊",
+    "emotion_category": "期待类",
+    "intensity_level": "重度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "不是说几万块一套吗 咋比我们这还贵",
+    "emotion_category": "惊讶类",
+    "intensity_level": "中度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "救人也要量力而行，可怜他自己的儿子了，被救的一家是个人的话应该负担恩人孩子从小到大的生活费。//:真的不建议牺牲自己救别人。自己家人怎么办？上热搜一下，然后没了。这么多溺水事故，这些人就是要去玩水，哎",
+    "emotion_category": "悲伤类",
+    "intensity_level": "中度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "请不要做无畏的挣扎📢你已经被我看中📢马上放下羞涩与我结婚📢请不要做无畏的挣扎📢你已经被我看中📢马上放下羞涩与我结婚📢请不要做无畏的挣扎📢你已经被我看中📢马上放下羞涩与我结婚📢请不要做无畏的挣扎📢你已经被我看中📢马上放下羞涩与我结婚📢请不要做无畏的挣扎📢你已经被我看中📢马上放下羞涩与我结婚📢请不要做无畏的挣扎📢你已经被我看中📢马上放下羞涩与我结婚📢请不要做无畏的挣扎",
+    "emotion_category": "期待类",
+    "intensity_level": "重度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "演都不演了",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "肇事方信息没怎么提，受害者信息新闻不必报道那么多吧，家里宠与不宠的，与事情性质没有太多关系",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "韬光养晦啊",
+    "emotion_category": "惊讶类",
+    "intensity_level": "重度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "一家人都不如狗",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "永恒黑暗吞噬而来",
+    "emotion_category": "恐惧类",
+    "intensity_level": "重度",
+    "label": 8,
+    "category_id": "fearful",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "都是从这个年纪来的 这个事不能怪孩子虚荣 也不是攀比不攀比 也不是光沟通就能解决的 再怎么沟通 同学就是会嘲笑 自己不可能心里不在乎 私下就是会有很多同学说你 还会看不起你 光跟孩子沟通了孩子就会心里一点不在乎那些同学的眼光吗 不可能的 最好的就是沟通完了然后再就是父母接 就是开车接",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "下次继续加油",
+    "emotion_category": "期待类",
+    "intensity_level": "轻度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "股票账户只剩三成市值",
+    "emotion_category": "忧虑类",
+    "intensity_level": "中度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "有些智障随便带孩子玩，没有危险意识，害了好人",
+    "emotion_category": "厌恶类",
+    "intensity_level": "极度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "中国被俄罗斯摆了一道，俄罗斯本来就亲美，只不过美国不愿意跟他打交道，光想着好了，之前哪怕被制裁也支持俄罗斯，现在反过来被将了一军",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "外带餐漏得一塌糊涂",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "怎么这对兄妹是要走戏精路线了吗，就爱跟教练杠起来吗，不管是本方还是对方教练。",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "为什么不保全自己，量力而行，自己的家人小孩多崩溃啊",
+    "emotion_category": "悲伤类",
+    "intensity_level": "重度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "辜负信任，深感惭愧",
+    "emotion_category": "羞愧类",
+    "intensity_level": "极度",
+    "label": 9,
+    "category_id": "ashamed",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "176平3室1厅，，真的有点豪",
+    "emotion_category": "惊讶类",
+    "intensity_level": "中度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "\"加大执法力度。",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "跑鹤岗花那么多钱买房……这真的是钱没地去了。",
+    "emotion_category": "惊讶类",
+    "intensity_level": "中度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "了不起的中国人民做出的伟大的事情，要以商业电影的形式宣传出去，主动出击， 做到了，朱一龙也做到了！",
+    "emotion_category": "自豪类",
+    "intensity_level": "重度",
+    "label": 10,
+    "category_id": "proud",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "鹤岗的楼又卖不动了？...",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "别整天爆冷世界顶尖选手都有输赢好吗",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "男的可能以为野生的捡走了，希望看到能归还主人",
+    "emotion_category": "期待类",
+    "intensity_level": "轻度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "陌生人跳下河救起我的孩子",
+    "emotion_category": "感激类",
+    "intensity_level": "极度",
+    "label": 12,
+    "category_id": "grateful",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "穷人买不起，富人不赖去",
+    "emotion_category": "厌恶类",
+    "intensity_level": "轻度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "草台班子",
+    "emotion_category": "平静类",
+    "intensity_level": "重度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "新冠疫苗研发者竟被网暴致死！心寒至极",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "说明王皓讨厌日本人",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "车位20W，真黑啊！",
+    "emotion_category": "惊讶类",
+    "intensity_level": "重度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "这件事不应该被埋没！",
+    "emotion_category": "愤怒类",
+    "intensity_level": "重度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "“从到宠物狗能看到主人的品行”，“在小孩子身上能看到大人的品行”，这话一点儿都没错。当然，小孩子的不当行为可以理解，但理解不意味着“接受”和“认同”，更不意味着“免责”。",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "不理解，但是尊重，因为根本管不了。",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "我是学生给我亲一口我求求你了我求求你了我求求你了我求求你了我求求你",
+    "emotion_category": "期待类",
+    "intensity_level": "极度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "不说他俩分了吗？到底什么是真的",
+    "emotion_category": "困惑类",
+    "intensity_level": "轻度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "这是抱走吗？这是提着尾巴拎走了",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "小城市有小城市的好，可能真的有人想避世远离大城市的生活也不一定呢，毕竟怎么选择的人都有",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "举报污染被解雇！天理何在",
+    "emotion_category": "愤怒类",
+    "intensity_level": "重度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "祝福",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "这样的悲剧，确实令人痛心，愿伤者早日康复。小孩子幼儿园毕业，还需要搞什么仪式？也许贫穷限制了我的想像力。另外，现在旅游的风限指数好象很高。",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "小光妈妈在就好了",
+    "emotion_category": "期待类",
+    "intensity_level": "轻度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "哪有人买啊",
+    "emotion_category": "困惑类",
+    "intensity_level": "轻度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "我都不嫌弃三轮车🛺",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "收到客户的积极反馈心里甜甜的",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "这就是打印机吗",
+    "emotion_category": "惊讶类",
+    "intensity_level": "重度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "逗着你玩、耍着你玩，谁是被耍的对象？",
+    "emotion_category": "忧虑类",
+    "intensity_level": "重度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "电梯停在13层门自己打开",
+    "emotion_category": "恐惧类",
+    "intensity_level": "中度",
+    "label": 8,
+    "category_id": "fearful",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "大火后邻居们送来的家具日用品",
+    "emotion_category": "感激类",
+    "intensity_level": "中度",
+    "label": 12,
+    "category_id": "grateful",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "肇事者一点不提，怎么回事？",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "普京不能去，去了就是海牙见",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "救命之恩，没齿难忘",
+    "emotion_category": "感激类",
+    "intensity_level": "重度",
+    "label": 12,
+    "category_id": "grateful",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "实至名归",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "这样子的背影能说是看出来是哪一个人也是牛逼的",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "尊重他人命运 不要一命换一命",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "我考上梦想的大学了！此刻的幸福无法形容",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "年轻人都外流剩一群老人，这房价是来搞笑的吗",
+    "emotion_category": "厌恶类",
+    "intensity_level": "轻度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "记住车牌号报警找回吧",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "一天天就知道爆冷爆冷",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "找到了吗？",
+    "emotion_category": "困惑类",
+    "intensity_level": "轻度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "唉",
+    "emotion_category": "悲伤类",
+    "intensity_level": "极度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "就非得逞能去救人吗？",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "是该好好谈谈心了呀",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "基因编辑结果即将公布！改写人类",
+    "emotion_category": "期待类",
+    "intensity_level": "重度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "肇事者呢 怎么没说",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "张本智和加油！",
+    "emotion_category": "期待类",
+    "intensity_level": "中度",
+    "label": 7,
+    "category_id": "excited",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "经济形势不好房贷压力更大",
+    "emotion_category": "忧虑类",
+    "intensity_level": "中度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "王笑笑你真是挺下见的",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "绝代佳人仙姿佚貌冰肌玉骨眉目如画环肥燕瘦眉清目秀千娇百媚梨花带雨宛转蛾眉靡颜腻理粉妆玉琢月里嫦娥国色天姿玉貌花容秀外惠中仙姿玉貌美若天仙美愈天人貌赛西施美艳绝世清艳脱俗妖娆动人艳光四射淡扫峨眉嗪首蛾眉淡妆浓抹双瞳剪水貌美如花美如冠玉红飞翠舞齿白唇红绰约多姿亭亭玉立如花似玉花枝招展出水芙蓉姿容绝代玉指如葱肤如凝脂清秀高雅秋波流转樱桃小口空谷幽兰眉如新月娇小玲珑小家碧玉粉装玉琢天桃李清丽脱俗花容月貌明眸皓齿天生丽质!",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "内定啦",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "小摩托赢点球嚣张的不得了，叽哩哇啦乱叫，上次被王楚钦打的一言不发",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "乌克兰的结果已经注定了，要么被瓜分，要么被殖民，要么东西分治！",
+    "emotion_category": "悲伤类",
+    "intensity_level": "中度",
+    "label": 1,
+    "category_id": "sad",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "都是公务员买的吧",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "拾荒老人不懂非法收养，他只是捡了孩子，把孩子养大了。",
+    "emotion_category": "感激类",
+    "intensity_level": "中度",
+    "label": 12,
+    "category_id": "grateful",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "背叛革命害死同志",
+    "emotion_category": "忏悔类",
+    "intensity_level": "极度",
+    "label": 15,
+    "category_id": "repentant",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "我总说你身上有独特的香水味 在你离开之后我才知道后调是我的眼泪",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "买这种热搜不要敛",
+    "emotion_category": "厌恶类",
+    "intensity_level": "重度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "俄美之间有不可调和的矛盾和分歧根本无法谈拢的！",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "查车牌找当事人就可以了啊多简单",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "赌城，赌把大的",
+    "emotion_category": "厌恶类",
+    "intensity_level": "轻度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "一直这么肆意下去",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "这车为啥司机开成这样的呀？",
+    "emotion_category": "困惑类",
+    "intensity_level": "中度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "ㅎㄹ...真的疯了 完全是 legend 啊ㅋㅋ这种程度真的不是天才吗 ㅅㅂ…做到这种程度的话就完全是神吧ㅠㅠ…以后也请一直幸福地生活下去吧♡ 今天完全展现出帅气的角度呢 是路过的蚂蚁都会惊叹的程度啊",
+    "emotion_category": "开心类",
+    "intensity_level": "重度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "一个月物业费413",
+    "emotion_category": "平静类",
+    "intensity_level": "中度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "当了二鬼子你还叫尼玛呢 尊重你配吗",
+    "emotion_category": "厌恶类",
+    "intensity_level": "极度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "extreme",
+    "intensity_score": 1.0
+  },
+  {
+    "text": "事实证明张本已经符合小日本的形象:知小礼而无大义，拘小节而无大德，重末节而轻廉耻，畏威而不怀德。白告无妄之灾。",
+    "emotion_category": "厌恶类",
+    "intensity_level": "中度",
+    "label": 6,
+    "category_id": "disgusted",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "地球是平的？NASA直播翻车",
+    "emotion_category": "惊讶类",
+    "intensity_level": "中度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "冰川融化速度失控！人类药丸",
+    "emotion_category": "忧虑类",
+    "intensity_level": "重度",
+    "label": 11,
+    "category_id": "worried",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "多亏你记得带备用钥匙",
+    "emotion_category": "感激类",
+    "intensity_level": "中度",
+    "label": 12,
+    "category_id": "grateful",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "肇事司机呢？车祸原因呢？重点一个没说",
+    "emotion_category": "困惑类",
+    "intensity_level": "重度",
+    "label": 5,
+    "category_id": "confused",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "鹤岗真是飘了，它不知道有人选择鹤岗，就是因为便宜吗",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "演讲忘词的那五秒特别漫长",
+    "emotion_category": "忏悔类",
+    "intensity_level": "轻度",
+    "label": 15,
+    "category_id": "repentant",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "二普要小心了",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "把东方大国甩一边了",
+    "emotion_category": "开心类",
+    "intensity_level": "中度",
+    "label": 0,
+    "category_id": "happy",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "牛逼啊这开发商，胆子大真敢赌！怀疑买地钱+建设钱全是当地财政和银行出的",
+    "emotion_category": "惊讶类",
+    "intensity_level": "重度",
+    "label": 3,
+    "category_id": "surprised",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  },
+  {
+    "text": "王楚钦一输就是爆冷 其他主力输就是好好休息",
+    "emotion_category": "愤怒类",
+    "intensity_level": "轻度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "特朗普想的就是连俄制华，最少是让俄袖手旁观",
+    "emotion_category": "平静类",
+    "intensity_level": "轻度",
+    "label": 4,
+    "category_id": "calm",
+    "level_id": "mild",
+    "intensity_score": 0.25
+  },
+  {
+    "text": "不存在敷衍不敷衍。王教练做的对。为什么要尊重日本人呢？尊重日本人本身就是错的！",
+    "emotion_category": "愤怒类",
+    "intensity_level": "中度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "moderate",
+    "intensity_score": 0.5
+  },
+  {
+    "text": "熬夜成果被组长轻描淡写",
+    "emotion_category": "愤怒类",
+    "intensity_level": "重度",
+    "label": 2,
+    "category_id": "angry",
+    "level_id": "severe",
+    "intensity_score": 0.75
+  }
+]

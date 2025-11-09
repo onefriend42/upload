@@ -1,0 +1,4 @@
+.welcome-contain {
+  display: flex;
+  column-gap: 4px;
+}

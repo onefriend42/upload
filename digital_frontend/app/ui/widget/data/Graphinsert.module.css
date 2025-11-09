@@ -1,0 +1,8 @@
+.container {
+  width: 98%;
+  height: 350px;
+  margin-top: 0;
+  border: none;
+  outline: none;
+  background: var(--md-sys-color-surface-variant);
+} 

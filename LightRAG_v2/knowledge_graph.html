@@ -1,0 +1,155 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script src="lib/bindings/utils.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 100vh;
+                 background-color: #ffffff;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+
+             
+        </style>
+    </head>
+
+
+    <body>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"color": "#F0CD65", "description": "\"\u81ea\u7136\u6742\u5fd7\u8986\u76d6\u5f3a\uff0c\u63cf\u8ff0\u4e86\u4e00\u4e2a\u51fa\u7248\u7269\u7684\u5f71\u54cd\u529b\u3002\"", "entity_type": "\"CATEGORY\"", "id": "\u81ea\u7136\u6742\u5fd7", "label": "\u81ea\u7136\u6742\u5fd7", "shape": "dot", "size": 10, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\"\u81ea\u7136\u6742\u5fd7\u8986\u76d6\u5f3a\uff0c\u63cf\u8ff0\u4e86\u4e00\u4e2a\u51fa\u7248\u7269\u7684\u5f71\u54cd\u529b\u3002\""}, {"color": "#F0CD65", "description": "\"\u5408\u6210\u8089\u7c7b\u8fce\u6765\u65b0\u7684\u7a81\u7834\uff0c\u63cf\u8ff0\u4e86\u6280\u672f\u8fdb\u6b65\u3002\"", "entity_type": "\"CATEGORY\"", "id": "\u5408\u6210\u8089\u7c7b", "label": "\u5408\u6210\u8089\u7c7b", "shape": "dot", "size": 10, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\"\u5408\u6210\u8089\u7c7b\u8fce\u6765\u65b0\u7684\u7a81\u7834\uff0c\u63cf\u8ff0\u4e86\u6280\u672f\u8fdb\u6b65\u3002\""}, {"color": "#B754F0", "description": "\"\u7535\u89c6\u53f0\u8f6c\u64ad\u6210\u529f\uff0c\u6d89\u53ca\u5230\u5a92\u4f53\u4f20\u64ad\u6d3b\u52a8\u3002\"", "entity_type": "\"ORGANIZATION\"", "id": "\u7535\u89c6\u53f0", "label": "\u7535\u89c6\u53f0", "shape": "dot", "size": 10, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\"\u7535\u89c6\u53f0\u8f6c\u64ad\u6210\u529f\uff0c\u6d89\u53ca\u5230\u5a92\u4f53\u4f20\u64ad\u6d3b\u52a8\u3002\""}, {"color": "#F0CD65", "description": "\"\u5403\u4e86\u6a59\u5b50\u4f1a\u5bfc\u81f4\u7535\u6c60\u81a8\u80c0\uff0c\u6a59\u5b50\u4e0e\u7535\u6c60\u81a8\u80c0\u6709\u5173\u8054\u3002\"", "entity_type": "\"CATEGORY\"", "id": "\u6a59\u5b50", "label": "\u6a59\u5b50", "shape": "dot", "size": 10, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\"\u5403\u4e86\u6a59\u5b50\u4f1a\u5bfc\u81f4\u7535\u6c60\u81a8\u80c0\uff0c\u6a59\u5b50\u4e0e\u7535\u6c60\u81a8\u80c0\u6709\u5173\u8054\u3002\""}, {"color": "#5088F0", "description": "\"\u5730\u7403\u662f\u7ea2\u8272\u7684\uff0c\u63cf\u8ff0\u4e86\u5730\u7403\u7684\u989c\u8272\u5c5e\u6027\u3002\"", "entity_type": "\"GEO\"", "id": "\u5730\u7403", "label": "\u5730\u7403", "shape": "dot", "size": 10, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\"\u5730\u7403\u662f\u7ea2\u8272\u7684\uff0c\u63cf\u8ff0\u4e86\u5730\u7403\u7684\u989c\u8272\u5c5e\u6027\u3002\""}, {"color": "#F0CD65", "description": "\"\u7535\u6c60\u81a8\u80c0\u7531\u5403\u6a59\u5b50\u5f15\u8d77\uff0c\u6d89\u53ca\u5230\u7269\u7406\u53d8\u5316\u3002\"", "entity_type": "\"CATEGORY\"", "id": "\u7535\u6c60", "label": "\u7535\u6c60", "shape": "dot", "size": 10, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\"\u7535\u6c60\u81a8\u80c0\u7531\u5403\u6a59\u5b50\u5f15\u8d77\uff0c\u6d89\u53ca\u5230\u7269\u7406\u53d8\u5316\u3002\""}, {"color": "#65F084", "description": "\"\u9ed1\u8272\u7684\u96f7\u7535\u77d7\u7acb\u5728\u91d1\u5b57\u5854\u4e0a\uff0c\u63cf\u8ff0\u4e86\u4e00\u4e2a\u7279\u6b8a\u5929\u6c14\u4e8b\u4ef6\u3002\"", "entity_type": "\"EVENT\"", "id": "\u9ed1\u8272\u7684\u96f7\u7535", "label": "\u9ed1\u8272\u7684\u96f7\u7535", "shape": "dot", "size": 10, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\"\u9ed1\u8272\u7684\u96f7\u7535\u77d7\u7acb\u5728\u91d1\u5b57\u5854\u4e0a\uff0c\u63cf\u8ff0\u4e86\u4e00\u4e2a\u7279\u6b8a\u5929\u6c14\u4e8b\u4ef6\u3002\""}, {"color": "#5088F0", "description": "\"\u91d1\u5b57\u5854\u662f\u5730\u70b9\uff0c\u4e0e\u9ed1\u8272\u7684\u96f7\u7535\u76f8\u5173\u8054\u3002\"", "entity_type": "\"GEO\"", "id": "\u91d1\u5b57\u5854", "label": "\u91d1\u5b57\u5854", "shape": "dot", "size": 10, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\"\u91d1\u5b57\u5854\u662f\u5730\u70b9\uff0c\u4e0e\u9ed1\u8272\u7684\u96f7\u7535\u76f8\u5173\u8054\u3002\""}, {"color": "#F0CD65", "description": "\"\u751f\u9c9c\u5e02\u573a\u4e0d\u53ef\u518d\u9006\uff0c\u6d89\u53ca\u5230\u5e02\u573a\u53d8\u5316\u3002\"", "entity_type": "\"CATEGORY\"", "id": "\u751f\u9c9c\u5e02\u573a", "label": "\u751f\u9c9c\u5e02\u573a", "shape": "dot", "size": 10, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\"\u751f\u9c9c\u5e02\u573a\u4e0d\u53ef\u518d\u9006\uff0c\u6d89\u53ca\u5230\u5e02\u573a\u53d8\u5316\u3002\""}]);
+                  edges = new vis.DataSet([{"description": "\"\u81ea\u7136\u6742\u5fd7\u8986\u76d6\u5f3a\uff0c\u5408\u6210\u8089\u7c7b\u8fce\u6765\u65b0\u7684\u7a81\u7834\uff0c\u53ef\u80fd\u6d89\u53ca\u5a92\u4f53\u62a5\u9053\u548c\u6280\u672f\u8fdb\u6b65\u7684\u5173\u7cfb\u3002\"", "from": "\u81ea\u7136\u6742\u5fd7", "keywords": "\"\u6280\u672f\u62a5\u9053, \u6df1\u5ea6\u5f71\u54cd\"", "length": 150, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\"\u6280\u672f\u62a5\u9053, \u6df1\u5ea6\u5f71\u54cd\"", "to": "\u5408\u6210\u8089\u7c7b", "width": 0.5}, {"description": "\"\u7535\u89c6\u53f0\u8f6c\u64ad\u6210\u529f\uff0c\u53ef\u80fd\u6d89\u53ca\u5230\u5408\u6210\u8089\u7c7b\u7684\u62a5\u9053\u6216\u63a8\u5e7f\u6d3b\u52a8\u3002\"", "from": "\u7535\u89c6\u53f0", "keywords": "\"\u5a92\u4f53\u4f20\u64ad, \u6280\u672f\u8fdb\u6b65\"", "length": 150, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\"\u5a92\u4f53\u4f20\u64ad, \u6280\u672f\u8fdb\u6b65\"", "to": "\u5408\u6210\u8089\u7c7b", "width": 0.5}, {"description": "\u5403\u4e86\u6a59\u5b50\u4f1a\u5bfc\u81f4\u7535\u6c60\u81a8\u80c0\uff0c\u6697\u793a\u6a59\u5b50\u4e0e\u5730\u7403\u4e4b\u95f4\u53ef\u80fd\u6709\u5173\u8054\uff0c\u6bd4\u5982\u571f\u58e4\u4e2d\u7684\u6210\u5206\u5f71\u54cd\u3002", "from": "\u6a59\u5b50", "keywords": "\u81ea\u7136\u73af\u5883", "length": 150, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\u81ea\u7136\u73af\u5883", "to": "\u5730\u7403", "width": 0.5}, {"description": "\"\u5403\u4e86\u6a59\u5b50\u4f1a\u5bfc\u81f4\u7535\u6c60\u81a8\u80c0\uff0c\u63cf\u8ff0\u4e86\u6a59\u5b50\u4e0e\u7535\u6c60\u81a8\u80c0\u4e4b\u95f4\u7684\u56e0\u679c\u5173\u7cfb\u3002\"", "from": "\u6a59\u5b50", "keywords": "\"\u56e0\u679c\u5173\u7cfb, \u7269\u7406\u53d8\u5316\"", "length": 150, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\"\u56e0\u679c\u5173\u7cfb, \u7269\u7406\u53d8\u5316\"", "to": "\u7535\u6c60", "width": 0.5}, {"description": "\u7535\u6c60\u81a8\u80c0\u53ef\u80fd\u53d7\u5730\u7403\u7279\u5b9a\u6761\u4ef6\u5f71\u54cd\uff0c\u5982\u6e29\u5ea6\u6216\u6750\u6599\u6765\u6e90\u3002", "from": "\u7535\u6c60", "keywords": "\u73af\u5883\u5f71\u54cd", "length": 150, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\u73af\u5883\u5f71\u54cd", "to": "\u5730\u7403", "width": 0.5}, {"description": "\"\u9ed1\u8272\u7684\u96f7\u7535\u77d7\u7acb\u5728\u91d1\u5b57\u5854\u4e0a\uff0c\u63cf\u8ff0\u4e86\u4e00\u4e2a\u5929\u6c14\u73b0\u8c61\u548c\u5730\u70b9\u7684\u5173\u7cfb\u3002\"", "from": "\u9ed1\u8272\u7684\u96f7\u7535", "keywords": "\"\u81ea\u7136\u73b0\u8c61, \u5730\u70b9\u5173\u8054\"", "length": 150, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\"\u81ea\u7136\u73b0\u8c61, \u5730\u70b9\u5173\u8054\"", "to": "\u91d1\u5b57\u5854", "width": 0.5}, {"description": "\u9ed1\u8272\u7684\u96f7\u7535\u77d7\u7acb\u5728\u91d1\u5b57\u5854\u4e0a\uff0c\u6697\u793a\u5730\u7406\u7279\u5f81\u548c\u53e4\u8ff9\u4e4b\u95f4\u7684\u8054\u7cfb\u3002", "from": "\u91d1\u5b57\u5854", "keywords": "\u5730\u6807\u5386\u53f2", "length": 150, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\u5730\u6807\u5386\u53f2", "to": "\u5730\u7403", "width": 0.5}, {"description": "\u751f\u9c9c\u5e02\u573a\u7684\u6d3b\u52a8\u53ef\u80fd\u4e0e\u5730\u7403\u8d44\u6e90\u76f4\u63a5\u76f8\u5173\uff0c\u5982\u519c\u4ea7\u54c1\u6765\u6e90\u3002", "from": "\u751f\u9c9c\u5e02\u573a", "keywords": "\u81ea\u7136\u8d44\u6e90\u4f9d\u8d56", "length": 150, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\u81ea\u7136\u8d44\u6e90\u4f9d\u8d56", "to": "\u5730\u7403", "width": 0.5}, {"description": "\u5408\u6210\u8089\u7c7b\u7684\u7a81\u7834\u53ef\u80fd\u57fa\u4e8e\u5bf9\u5730\u7403\u8d44\u6e90\u7684\u7406\u89e3\u548c\u5229\u7528\u3002", "from": "\u5730\u7403", "keywords": "\u79d1\u6280\u53d1\u5c55", "length": 150, "smooth": false, "source_id": "chunk-edd0fe4fc050fc643ea9ca65085a2753", "title": "\u79d1\u6280\u53d1\u5c55", "to": "\u5408\u6210\u8089\u7c7b", "width": 0.5}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {
+    "configure": {
+        "enabled": false
+    },
+    "edges": {
+        "color": {
+            "inherit": true
+        },
+        "smooth": {
+            "enabled": true,
+            "type": "dynamic"
+        }
+    },
+    "interaction": {
+        "dragNodes": true,
+        "hideEdgesOnDrag": false,
+        "hideNodesOnDrag": false
+    },
+    "physics": {
+        "enabled": true,
+        "stabilization": {
+            "enabled": true,
+            "fit": true,
+            "iterations": 1000,
+            "onlyDynamicEdges": false,
+            "updateInterval": 50
+        }
+    }
+};
+
+                  
+
+
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>

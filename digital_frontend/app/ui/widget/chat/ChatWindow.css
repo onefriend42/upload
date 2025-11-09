@@ -1,0 +1,11 @@
+.chat-entry {
+  display: flex;
+  width: 100%;
+  padding: 8px 0;
+}
+.chat-entry-character {
+  flex-direction: row;
+}
+.chat-entry-user {
+  flex-direction: row-reverse;
+}

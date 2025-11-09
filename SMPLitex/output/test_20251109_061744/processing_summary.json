@@ -1,0 +1,11 @@
+{
+  "timestamp": "2025-11-09T06:18:01.075640",
+  "input_image": "img/MEN-Jackets_Vests-id_00003336-09_1_front.jpg",
+  "workspace": "output/test_20251109_061744",
+  "outputs": {
+    "partial_textures": "output/test_20251109_061744/uv-textures",
+    "inpainted_textures": "output/test_20251109_061744/uv-textures-inpainted",
+    "final_texture": "output/test_20251109_061744/uv_textures_final",
+    "debug_images": "output/test_20251109_061744/debug"
+  }
+}

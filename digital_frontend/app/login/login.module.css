@@ -1,0 +1,224 @@
+.background {
+  display: flex;
+  background-color: var(--md-sys-color-surface-variant);
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.overlay {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  background-color: var(--overlay-color);
+}
+
+.welcome-back {
+  display: flex;
+  flex-direction: column;
+  row-gap: 2px;
+  align-items: center;
+}
+
+.function-out {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.login {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  row-gap: 16px;
+}
+
+.login-cridentials {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  row-gap: 8px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  row-gap: 32px;
+}
+
+.username {
+  min-width: 320px;
+}
+
+.email {
+  min-width: 320px;
+}
+
+.password {
+  min-width: 320px;
+}
+
+.login {
+  display: flex;
+  width: 40%;
+  height: 60%;
+  max-width: 400px;
+  padding: 20px;
+  background: var(--md-sys-color-surface);
+  border-radius: 24px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.left-guide {
+  display: flex;
+  align-items: center; /* 将子项在交叉轴上垂直居中 */
+  flex-wrap: wrap;
+  position: absolute;
+  top: 32px;
+  left: 32px;
+  height: 100%;
+  width: 480px;
+  max-width: 480px;
+}
+
+.register {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  padding: 12px;
+  background-color: var(--primary-color);
+  color: var(--md-sys-color-shadow);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.logo {
+  /* background: var(--md-sys-color-secondary);*/
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.know-us {
+  /* background: var(--md-sys-color-secondary);*/
+  position: absolute;
+  bottom: 5em;
+  left: 0;
+  max-width: 480px;
+  font-size: 32px;
+}
+
+.function-bar {
+  position: absolute;
+  top: 50%;
+  right: 5%;
+  transform: translateY(-50%);
+  display: grid;
+  grid-template-rows: 160px 160px 160px;
+  grid-template-columns: 160px 160px;
+  gap: 16px;
+} /* 父级元素需要设置为相对定位 */
+
+.function-desc-container-1 {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+  float: left;
+}
+
+.function-desc-container-2 {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+  float: right;
+  margin-left: 16px;
+  margin-right: 16px;
+  margin-top: 128px;
+}
+
+.card-variant1 {
+  width: 160px;
+  height: 160px;
+  background-color: var(--container-highlight-background-color);
+  color: #000;
+  border-radius: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-variant2 {
+  width: 160px;
+  height: 160px;
+  background-color: var(--container-highlight-background-color-variant);
+  color: #000;
+  border-radius: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-unused-1 {
+  width: 160px;
+  height: 160px;
+  background: #ffffff20;
+  border-radius: 24px;
+}
+
+.card-unused-2 {
+  width: 160px;
+  height: 160px;
+  background: #00000020;
+  border-radius: 24px;
+}
+
+@media (max-width: 1400px) {
+  .function-bar {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .function-bar {
+    display: none;
+  }
+
+  .left-guide {
+    display: flex;
+    align-items: center; /* 将子项在交叉轴上垂直居中 */
+    flex-wrap: wrap;
+    padding: 10px;
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    transform: translateY(-50%);
+    width: 80%;
+    height: 15%;
+  }
+
+  .logo {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .know-us {
+    display: none;
+  }
+  .login {
+    width: 100%;
+  }
+}

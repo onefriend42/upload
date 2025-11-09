@@ -1,0 +1,13 @@
+.sidebar-visible-container {
+  grid-template-columns: 16rem 1fr;
+}
+
+.sidebar-invisible-container {
+  grid-template-columns: 0 1fr;
+}
+
+.content-container-md {
+  border-radius: 0 !important;
+  margin: 0 !important;
+  height: calc(100% - 96px) !important;
+}

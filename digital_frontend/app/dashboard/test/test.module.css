@@ -1,0 +1,14 @@
+.content {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  column-gap: 16px;
+  flex-direction: column;
+  padding: 16px;
+}
+
+.test-audio-streaming-container {
+  padding: 16px;
+  border-radius: 24px;
+  background-color: var(--md-sys-color-surface, "#fff");
+}

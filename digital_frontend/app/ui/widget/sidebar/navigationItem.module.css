@@ -1,0 +1,25 @@
+.navigation-wrapper {
+  --md-list-item-bottom-space: 16px;
+  --md-list-item-leading-space: 0;
+  --md-list-item-container-shape: 24px;
+  border-radius: 36px;
+  --md-list-item-leading-space: 8px;
+}
+
+.navigation-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 4px;
+  flex-wrap: nowrap;
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+}
+
+.text {
+  font-size: 14px;
+  font-weight: 700;
+}

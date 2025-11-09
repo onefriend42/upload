@@ -1,0 +1,76 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  row-gap: 4px;
+  min-width: 320px;
+}
+
+.dropZone {
+  width: 30%;
+  border: 2px dashed var(--md-sys-color-on-surface);
+  border-radius: 15px;
+  padding: 10px;
+  text-align: center;
+  background-color: transparent;
+  transition: background-color 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.active {
+  background-color: #f0f0f0;
+}
+
+.fileInput {
+  display: none;
+}
+
+.fileInfo {
+  margin-top: 2px;
+  font-size: 14px;
+  font-weight: bolder;
+  color: gray;
+
+}
+
+.uploadText {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin-top: 0px;
+  margin-bottom: 10px;
+  color: gray;
+  font-weight: bolder;
+}
+
+.icon {
+  --md-icon-size: 48px;
+  color: var(--md-sys-color-primary);
+  margin-bottom: 0px;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.clickableText {
+  color: var(--md-sys-color-primary);
+  cursor: pointer;
+  font-weight: 500;
+  text-decoration: none;
+  transition: opacity 0.2s;
+  font-size: 14px;
+  font-weight: bolder
+}
+
+.clickableText:hover {
+  opacity: 0.8;
+}

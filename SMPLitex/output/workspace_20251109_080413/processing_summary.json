@@ -1,0 +1,11 @@
+{
+  "timestamp": "2025-11-09T08:04:51.581436",
+  "input_image": "/root/sj-tmp/SMPLitex/uploads/input_20251109_080413_MEN-Jackets_Vests-id_00003336-09_1_front.jpg",
+  "workspace": "/root/sj-tmp/SMPLitex/output/workspace_20251109_080413",
+  "outputs": {
+    "partial_textures": "/root/sj-tmp/SMPLitex/output/workspace_20251109_080413/uv-textures",
+    "inpainted_textures": "/root/sj-tmp/SMPLitex/output/workspace_20251109_080413/uv-textures-inpainted",
+    "final_texture": "/root/sj-tmp/SMPLitex/output/workspace_20251109_080413/uv_textures_final",
+    "debug_images": "/root/sj-tmp/SMPLitex/output/workspace_20251109_080413/debug"
+  }
+}
